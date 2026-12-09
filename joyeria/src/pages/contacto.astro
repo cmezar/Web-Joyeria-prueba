@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { normalizeWhatsAppPhone, whatsappPhone } from '../config/contact';
+
+const phone = normalizeWhatsAppPhone(whatsappPhone);
+const whatsappUrl = phone ? `https://wa.me/${phone}` : '#';
+---
+
+<Layout title="Contacto | Lúmina Joyas" description="Contacta al equipo de Lúmina Joyas.">
+  <section class="mx-auto max-w-4xl px-6 py-20">
+    <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Estamos para ayudarte</p>
+    <h1 class="mt-4 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Contacto</h1>
+    <p class="mt-6 max-w-2xl text-lg leading-8 text-stone-600">Consulta disponibilidad, medidas, materiales y alternativas directamente con nuestro vendedor.</p>
+    <div class="mt-10 grid gap-6 sm:grid-cols-2">
+      <div class="rounded-2xl border border-stone-200 bg-white p-6">
+        <h2 class="font-semibold text-stone-900">WhatsApp</h2>
+        <p class="mt-2 text-sm leading-6 text-stone-600">Recibe una respuesta personalizada sobre cualquier pieza del catálogo.</p>
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-700">Escribir por WhatsApp</a>
+      </div>
+      <div class="rounded-2xl border border-stone-200 bg-white p-6">
+        <h2 class="font-semibold text-stone-900">Horario de atención</h2>
+        <p class="mt-2 text-sm leading-6 text-stone-600">Lunes a viernes, de 09:00 a 18:00 horas.</p>
+        <p class="mt-4 text-sm text-stone-500">Información de prueba para el entorno local.</p>
+      </div>
+    </div>
+  </section>
+</Layout>

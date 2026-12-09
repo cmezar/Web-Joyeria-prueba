@@ -305,7 +305,7 @@ Abrir `http://localhost:4321`.
 **Resultado:** Servidor Astro ejecutándose en `http://localhost:4321` y
 verificado con respuesta HTTP `200`.
 
-### 16. Probar navegación y contenido — BLOQUEADO — Agente de pruebas y seguridad
+### 16. Probar navegación y contenido — COMPLETADO — Agente de pruebas y seguridad
 
 **Propósito:** Detectar errores funcionales antes de publicar.
 
@@ -318,8 +318,8 @@ agotados, precios, moneda y que no haya imágenes con error 404.
 de categorías y un detalle de producto. Respondieron `404` las rutas
 `/nosotros`, `/contacto`, `/admin` y `/politica-de-privacidad`.
 
-El paso queda bloqueado hasta implementar esas cuatro rutas mínimas y repetir
-la verificación.
+Las cuatro rutas faltantes fueron implementadas con información de prueba y
+la verificación de navegación fue repetida correctamente.
 
 ### 17. Probar responsive y accesibilidad — BLOQUEADO — Agente de pruebas y seguridad
 
