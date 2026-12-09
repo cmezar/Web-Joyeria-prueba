@@ -20,7 +20,7 @@ const byCategory = (category: string) => products.filter((product) => product.ca
       <p class="mt-4 max-w-2xl text-lg leading-8 text-stone-600">Explora nuestras colecciones mientras recorres la página. Cada sección presenta una selección inicial y te permite acceder al catálogo completo.</p>
     </div>
 
-    <div id="matrimonio">
+    <div id="matrimonio" data-scroll-section>
       <div class="border-t-0 py-16 sm:py-20">
         <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección</p>
         <h2 class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Matrimonio</h2>
@@ -30,7 +30,7 @@ const byCategory = (category: string) => products.filter((product) => product.ca
       <HomeCategorySection title="Anillos de matrimonio" description="Argollas para celebrar una unión para toda la vida." href="/argollas-de-matrimonio" products={byCategory('argollas-de-matrimonio')} />
     </div>
 
-    <div id="para-ellas">
+    <div id="para-ellas" data-scroll-section>
       <div class="border-t border-stone-200 py-16 sm:py-20">
         <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección</p>
         <h2 class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Para ellas</h2>
@@ -42,7 +42,7 @@ const byCategory = (category: string) => products.filter((product) => product.ca
       <HomeCategorySection title="Colgantes" href="/colgantes" products={byCategory('colgantes')} />
     </div>
 
-    <div id="para-el">
+    <div id="para-el" data-scroll-section>
       <div class="border-t border-stone-200 py-16 sm:py-20">
         <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección</p>
         <h2 class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Para él</h2>
@@ -57,12 +57,12 @@ const byCategory = (category: string) => products.filter((product) => product.ca
       <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Servicios Emporio Joyas</p>
       <h2 id="servicios" class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Reparaciones y Tasación</h2>
       <div class="mt-8 grid gap-6 md:grid-cols-2">
-        <article class="rounded-2xl bg-stone-900 p-7 text-white">
+        <article id="reparaciones" data-scroll-section class="rounded-2xl bg-stone-900 p-7 text-white">
           <h3 class="text-2xl font-semibold">Reparaciones</h3>
           <p class="mt-4 leading-7 text-stone-300">Reparamos y mantenemos joyas de oro, plata y platino: soldaduras, ajustes, pulido, engaste, grabado y transformaciones.</p>
           <a href="/reparaciones" class="mt-6 inline-flex rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-stone-900 hover:bg-amber-100">Ver más</a>
         </article>
-        <article class="rounded-2xl bg-amber-50 p-7 text-stone-900">
+        <article id="tasacion" data-scroll-section class="rounded-2xl bg-amber-50 p-7 text-stone-900">
           <h3 class="text-2xl font-semibold">Tasación</h3>
           <p class="mt-4 leading-7 text-stone-700">Solicita un reporte técnico y una valoración independiente para joyas, relojes, herencias, seguros y otros fines.</p>
           <a href="/tasacion" class="mt-6 inline-flex rounded-full bg-stone-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-stone-700">Ver más</a>
