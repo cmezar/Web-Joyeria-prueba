@@ -127,7 +127,7 @@ Incluir `id`, `nombre`, `categoria`, `descripcion`, `precio`, `moneda`,
 `joyeria/src/types/product.ts`, incluyendo slug, categorías, precio, moneda,
 imágenes, material y disponibilidad.
 
-### 6. Crear la estructura de carpetas — PENDIENTE — Agente backend / frontend
+### 6. Crear la estructura de carpetas — COMPLETADO — Agente backend / frontend
 
 **Propósito:** Separar datos, vistas, componentes, estilos e imágenes.
 
@@ -145,6 +145,10 @@ public/
 ```
 
 **Dependencias:** Pasos 3 y 5.
+
+**Resultado:** Estructura creada en `joyeria/src/` para componentes, layouts,
+datos, tipos, estilos y utilidades, además de `joyeria/public/images/products/`
+para las imágenes del catálogo.
 
 ### 7. Crear el catálogo de prueba — PENDIENTE — Agente backend
 
