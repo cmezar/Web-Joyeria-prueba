@@ -75,5 +75,6 @@ dinámico también fueron creados. La configuración de WhatsApp quedó preparad
 mediante `joyeria/.env.example` y el número real fue configurado localmente en
 `joyeria/.env`. El generador de enlaces también fue implementado en
 `joyeria/src/config/contact.ts`. Los botones de WhatsApp ya fueron agregados a
-las tarjetas y al detalle de producto. El siguiente paso es levantar el
-servidor local, correspondiente al paso 15 del plan.
+las tarjetas y al detalle de producto. El servidor local ya está ejecutándose
+en `http://localhost:4321` y responde correctamente. El siguiente paso es
+probar la navegación y el contenido, correspondiente al paso 16 del plan.

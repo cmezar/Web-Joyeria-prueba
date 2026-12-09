@@ -290,7 +290,7 @@ y etiquetas accesibles.
 
 ## Fase 5: ejecución y validación
 
-### 15. Levantar el servidor local — PENDIENTE — Agente DevOps
+### 15. Levantar el servidor local — COMPLETADO — Agente DevOps
 
 **Propósito:** Ver y probar la aplicación durante el desarrollo.
 
@@ -301,6 +301,9 @@ npm run dev
 Abrir `http://localhost:4321`.
 
 **Dependencias:** Pasos 3 y 9 a 14.
+
+**Resultado:** Servidor Astro ejecutándose en `http://localhost:4321` y
+verificado con respuesta HTTP `200`.
 
 ### 16. Probar navegación y contenido — PENDIENTE — Agente de pruebas y seguridad
 
