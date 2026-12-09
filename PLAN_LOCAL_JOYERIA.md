@@ -74,7 +74,7 @@ npm --version
 **Verificación realizada:** Node.js `v24.19.0` y npm `11.17.0` están
 instalados y disponibles en PowerShell.
 
-### 3. Crear el proyecto Astro — PENDIENTE — Agente DevOps
+### 3. Crear el proyecto Astro — COMPLETADO — Agente DevOps
 
 **Propósito:** Generar la aplicación base y su configuración.
 
@@ -88,6 +88,10 @@ npx astro add tailwind
 Seleccionar TypeScript y una plantilla mínima durante el asistente.
 
 **Dependencias:** Paso 2.
+
+**Resultado:** Proyecto creado en `joyeria/` con Astro, TypeScript, Tailwind
+CSS y dependencias instaladas. La compilación `npm run build` finalizó
+correctamente y generó `joyeria/dist/`.
 
 ### 4. Inicializar Git y la configuración básica — PENDIENTE — Agente DevOps
 

@@ -67,8 +67,9 @@ El sitio **no** incluirá en esta etapa:
 
 ## Siguiente paso
 
-Crear el proyecto Astro, correspondiente al paso 3 del plan. Node.js y npm ya
-fueron verificados:
+El proyecto Astro ya fue creado en `joyeria/` y su compilación fue verificada
+correctamente. El siguiente paso es inicializar Git y la configuración básica,
+correspondiente al paso 4 del plan:
 
 ```powershell
 node --version
