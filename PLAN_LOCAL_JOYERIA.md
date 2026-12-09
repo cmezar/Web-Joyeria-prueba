@@ -112,7 +112,7 @@ Astro/Node y los secretos están excluidos mediante `.gitignore`.
 
 ## Fase 2: modelo y contenido
 
-### 5. Definir el modelo de producto — PENDIENTE — Agente de producto / backend
+### 5. Definir el modelo de producto — COMPLETADO — Agente de producto / backend
 
 **Propósito:** Establecer una estructura uniforme para mostrar y filtrar los
 productos.
@@ -122,6 +122,10 @@ Incluir `id`, `nombre`, `categoria`, `descripcion`, `precio`, `moneda`,
 `aros`, `colgantes` y `perlas`.
 
 **Dependencias:** Paso 3.
+
+**Resultado:** Contrato TypeScript creado en
+`joyeria/src/types/product.ts`, incluyendo slug, categorías, precio, moneda,
+imágenes, material y disponibilidad.
 
 ### 6. Crear la estructura de carpetas — PENDIENTE — Agente backend / frontend
 
