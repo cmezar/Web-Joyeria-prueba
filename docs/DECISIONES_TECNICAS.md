@@ -78,3 +78,5 @@ mediante `joyeria/.env.example` y el número real fue configurado localmente en
 las tarjetas y al detalle de producto. El servidor local ya está ejecutándose
 en `http://localhost:4321`. La prueba del paso 16 detectó cuatro rutas mínimas
 pendientes: `/nosotros`, `/contacto`, `/admin` y `/politica-de-privacidad`.
+La revisión estructural de responsive y accesibilidad pasó en las 7 rutas
+existentes, pero el paso 17 queda bloqueado hasta completar esas rutas.

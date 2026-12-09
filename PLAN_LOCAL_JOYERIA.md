@@ -321,7 +321,7 @@ de categorías y un detalle de producto. Respondieron `404` las rutas
 El paso queda bloqueado hasta implementar esas cuatro rutas mínimas y repetir
 la verificación.
 
-### 17. Probar responsive y accesibilidad — PENDIENTE — Agente de pruebas y seguridad
+### 17. Probar responsive y accesibilidad — BLOQUEADO — Agente de pruebas y seguridad
 
 **Propósito:** Garantizar una experiencia correcta en móvil, tablet y
 escritorio.
@@ -330,6 +330,12 @@ Probar navegación con teclado, estados `focus`, textos alternativos, tamaño
 de botones, contraste y legibilidad.
 
 **Dependencias:** Paso 15.
+
+**Resultado parcial:** Las 7 rutas existentes pasaron la revisión estructural
+de viewport responsive, idioma español, enlace de salto al contenido, textos
+`alt` y estilos `focus-visible`. El paso queda bloqueado hasta implementar y
+revisar también `/nosotros`, `/contacto`, `/admin` y
+`/politica-de-privacidad`.
 
 ### 18. Probar WhatsApp — PENDIENTE — Agente de pruebas y seguridad
 
