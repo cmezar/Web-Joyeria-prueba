@@ -4,6 +4,9 @@ Catálogo público de Emporio Joyas construido con Astro, TypeScript y Tailwind 
 Permite consultar productos y contactar al vendedor por WhatsApp. No incluye
 venta en línea, carrito ni pagos.
 
+El diseño utiliza un enfoque mobile-first y se adapta a teléfonos, tablets y
+escritorios.
+
 ## Requisitos
 
 - Node.js LTS.

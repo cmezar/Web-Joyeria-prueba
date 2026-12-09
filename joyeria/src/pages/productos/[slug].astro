@@ -96,12 +96,12 @@ const specs = categorySpecs[product.categoria] ?? categorySpecs.anillos;
 
         <div id="panel-detalles" data-panel="detalles" role="tabpanel" hidden>
           <div class="overflow-hidden rounded-xl border border-stone-200 text-sm">
-            <div class="grid grid-cols-2 bg-stone-100 p-4"><strong>Joya</strong><span>{specs.type}</span></div>
-            <div class="grid grid-cols-2 p-4"><strong>Tipo de cierre</strong><span>{specs.closure}</span></div>
-            <div class="grid grid-cols-2 bg-stone-100 p-4"><strong>Producto</strong><span>{product.nombre}</span></div>
-            <div class="grid grid-cols-2 p-4"><strong>Peso aprox. en gramos</strong><span>{weight}</span></div>
-            <div class="grid grid-cols-2 bg-stone-100 p-4"><strong>Color del metal</strong><span>{specs.color}</span></div>
-            <div class="grid grid-cols-2 p-4"><strong>Referencia</strong><span>{product.id}</span></div>
+            <div class="grid grid-cols-1 gap-1 bg-stone-100 p-4 sm:grid-cols-2"><strong>Joya</strong><span>{specs.type}</span></div>
+            <div class="grid grid-cols-1 gap-1 p-4 sm:grid-cols-2"><strong>Tipo de cierre</strong><span>{specs.closure}</span></div>
+            <div class="grid grid-cols-1 gap-1 bg-stone-100 p-4 sm:grid-cols-2"><strong>Producto</strong><span>{product.nombre}</span></div>
+            <div class="grid grid-cols-1 gap-1 p-4 sm:grid-cols-2"><strong>Peso aprox. en gramos</strong><span>{weight}</span></div>
+            <div class="grid grid-cols-1 gap-1 bg-stone-100 p-4 sm:grid-cols-2"><strong>Color del metal</strong><span>{specs.color}</span></div>
+            <div class="grid grid-cols-1 gap-1 p-4 sm:grid-cols-2"><strong>Referencia</strong><span>{product.id}</span></div>
           </div>
         </div>
 
