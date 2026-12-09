@@ -246,7 +246,7 @@ precio y disponibilidad.
 
 ## Fase 4: contacto por WhatsApp
 
-### 12. Configurar el número del vendedor — BLOQUEADO — Agente de integración
+### 12. Configurar el número del vendedor — COMPLETADO — Agente de integración
 
 **Propósito:** Definir el destino de las consultas sin implementar ventas.
 
@@ -258,10 +258,10 @@ en el código.
 
 **Preparación realizada:** Se creó `joyeria/.env.example` con la variable
 `PUBLIC_WHATSAPP_PHONE` y el normalizador en `joyeria/src/config/contact.ts`.
-Falta completar la variable con el número real del vendedor en un archivo
-local `.env`; no se debe inventar ni versionar ese número.
+La variable fue configurada localmente en `joyeria/.env`; el archivo está
+excluido de Git y no contiene valores en el repositorio.
 
-### 13. Crear el generador de enlaces — PENDIENTE — Agente de integración
+### 13. Crear el generador de enlaces — COMPLETADO — Agente de integración
 
 **Propósito:** Crear enlaces reutilizables con mensajes personalizados.
 
@@ -269,6 +269,10 @@ Usar el formato `https://wa.me/NUMERO?text=MENSAJE_CODIFICADO` y aplicar
 `encodeURIComponent` al mensaje, incluyendo nombre y referencia del producto.
 
 **Dependencias:** Paso 12.
+
+**Resultado:** `generateWhatsAppProductLink` fue creado en
+`joyeria/src/config/contact.ts`. Limpia el teléfono, codifica el mensaje e
+incluye nombre, referencia y URL opcional del producto.
 
 ### 14. Agregar botones de WhatsApp — PENDIENTE — Agente de integración
 

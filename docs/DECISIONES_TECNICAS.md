@@ -72,6 +72,7 @@ la configuración Git ya está lista. El modelo de producto fue definido en
 `joyeria/src/types/product.ts`. La estructura de carpetas, el catálogo de
 prueba, placeholders locales, layout global, vistas filtradas y detalle
 dinámico también fueron creados. La configuración de WhatsApp quedó preparada
-mediante `joyeria/.env.example`, pero el paso 12 está bloqueado hasta recibir
-el número real del vendedor. No se debe inventar ese valor. El generador de
-enlaces puede implementarse de forma independiente en el paso 13.
+mediante `joyeria/.env.example` y el número real fue configurado localmente en
+`joyeria/.env`. El generador de enlaces también fue implementado en
+`joyeria/src/config/contact.ts`. El siguiente paso es agregar los botones de
+WhatsApp al catálogo y al detalle, correspondiente al paso 14 del plan.
