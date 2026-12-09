@@ -69,6 +69,6 @@ El sitio **no** incluirá en esta etapa:
 
 El proyecto Astro ya fue creado en `joyeria/`, su compilación fue verificada y
 la configuración Git ya está lista. El modelo de producto fue definido en
-`joyeria/src/types/product.ts`. La estructura de carpetas del frontend también
-fue creada. El siguiente paso es crear el catálogo de prueba, correspondiente
-al paso 7 del plan.
+`joyeria/src/types/product.ts`. La estructura de carpetas y el catálogo de
+prueba también fueron creados. El siguiente paso es preparar las imágenes,
+correspondiente al paso 8 del plan.

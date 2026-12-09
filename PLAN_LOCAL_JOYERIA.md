@@ -150,7 +150,7 @@ public/
 datos, tipos, estilos y utilidades, además de `joyeria/public/images/products/`
 para las imágenes del catálogo.
 
-### 7. Crear el catálogo de prueba — PENDIENTE — Agente backend
+### 7. Crear el catálogo de prueba — COMPLETADO — Agente backend
 
 **Propósito:** Disponer de datos para construir la interfaz sin depender aún
 de una base de datos o CMS.
@@ -160,6 +160,10 @@ de una base de datos o CMS.
 - Incluir un producto agotado y uno con nombre largo.
 
 **Dependencias:** Pasos 5 y 6.
+
+**Resultado:** Catálogo tipado creado en `joyeria/src/data/products.ts` con 18
+productos de prueba, tres por categoría, incluyendo estados disponible,
+agotado y bajo pedido.
 
 ### 8. Preparar las imágenes — PENDIENTE — Agente UX/UI / frontend
 
