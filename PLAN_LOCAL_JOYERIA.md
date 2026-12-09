@@ -58,7 +58,7 @@ WhatsApp como canal de consulta y generación estática para velocidad y SEO.
 
 **Registro:** `docs/DECISIONES_TECNICAS.md`.
 
-### 2. Instalar herramientas locales — PENDIENTE — Agente DevOps
+### 2. Instalar herramientas locales — COMPLETADO — Agente DevOps
 
 **Propósito:** Preparar el entorno para crear y ejecutar el sitio.
 
@@ -70,6 +70,9 @@ npm --version
 ```
 
 **Dependencias:** Paso 1.
+
+**Verificación realizada:** Node.js `v24.19.0` y npm `11.17.0` están
+instalados y disponibles en PowerShell.
 
 ### 3. Crear el proyecto Astro — PENDIENTE — Agente DevOps
 

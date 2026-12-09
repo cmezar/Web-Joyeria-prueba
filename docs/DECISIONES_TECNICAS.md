@@ -67,7 +67,8 @@ El sitio **no** incluirá en esta etapa:
 
 ## Siguiente paso
 
-Instalar Node.js LTS y npm, correspondiente al paso 2 del plan:
+Crear el proyecto Astro, correspondiente al paso 3 del plan. Node.js y npm ya
+fueron verificados:
 
 ```powershell
 node --version
