@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { normalizeWhatsAppPhone, whatsappPhone } from '../config/contact';
+
+const phone = normalizeWhatsAppPhone(whatsappPhone);
+const whatsappUrl = phone ? `https://wa.me/${phone}?text=${encodeURIComponent('Hola, quisiera cotizar una reparación de joyas.')}` : '#';
+
+const services = [
+  ['Mantención', 'Limpieza y pulido de joyas de plata desde $15.000 y de oro desde $19.000.'],
+  ['Rodinado', 'Rodinado de joyas de oro o platino desde $38.000.'],
+  ['Mantención completa', 'Limpieza, pulido, apriete o engaste de piedras, enderezado y acabado para dejar la pieza similar a nueva.'],
+  ['Soldaduras', 'Soldaduras de cadenas, colgantes y aros en plata, oro amarillo, oro rosado, oro blanco o platino.'],
+  ['Agrandar o achicar anillos', 'Ajustes de anillos, argollas y otras piezas según metal y complejidad.'],
+  ['Hilado de perlas', 'Hilado nudo a nudo de collares de perlas o cuentas desde $28.000, según cantidad.'],
+  ['Engaste de piedras', 'Engaste de zircones, diamantes y piedras naturales desde $22.000.'],
+  ['Cambio de perlas', 'Cambio o reposición de perlas cultivadas en anillos y aros desde $22.000.'],
+  ['Hechuras y transformaciones', 'Diseño y transformación de joyas de oro o platino con presupuesto según pieza y complejidad.'],
+  ['Grabado láser', 'Grabado interior o exterior en anillos, placas, pulseras y otros metales desde $15.000.'],
+  ['Fotograbado', 'Fotograbado láser de placas, discos, piochas y colgantes desde $18.000.'],
+];
+---
+
+<Layout title="Reparaciones | Emporio Joyas" description="Servicio de reparación y mantenimiento de joyas de Emporio Joyas.">
+  <section class="mx-auto max-w-7xl px-6 py-16 sm:py-20">
+    <div class="max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Servicio de taller</p>
+      <h1 class="mt-4 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Reparación y mantenimiento de joyas</h1>
+      <p class="mt-6 text-lg leading-8 text-stone-600">Realizamos reparaciones de calidad en joyas de oro, platino y plata, con técnicas tradicionales y tecnología láser para soldaduras y grabados.</p>
+    </div>
+
+    <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {services.map(([name, description]) => (
+        <article class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
+          <h2 class="text-lg font-semibold text-stone-900">{name}</h2>
+          <p class="mt-3 text-sm leading-6 text-stone-600">{description}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="mt-12 rounded-2xl bg-amber-50 p-8">
+      <h2 class="text-2xl font-semibold text-stone-900">Cotiza tu reparación</h2>
+      <p class="mt-3 max-w-2xl leading-7 text-stone-700">El valor final depende del material, el estado de la pieza y la complejidad del trabajo. Si dispones de oro, podemos utilizarlo para elaborar o transformar tu joya.</p>
+      <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold text-white hover:bg-emerald-700">Consultar por WhatsApp</a>
+      <p class="mt-4 text-sm text-stone-600">Atendemos previa cita en Pedro de Valdivia 3474, local 63 B, Caracol Ñuñoa Centro.</p>
+    </div>
+  </section>
+</Layout>

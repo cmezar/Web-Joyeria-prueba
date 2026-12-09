@@ -53,6 +53,7 @@ Abrir `http://localhost:4321`.
 /colgantes
 /collares-con-perlas
 /colleras
+/reparaciones
 /anillos
 /pulseras
 /productos/[slug]

@@ -30,6 +30,7 @@ El sitio permitirá:
 | `/colgantes` | Catálogo de colgantes | Público |
 | `/collares-con-perlas` | Catálogo de collares con perlas | Público |
 | `/colleras` | Catálogo de colleras | Público |
+| `/reparaciones` | Servicio de reparación y mantenimiento | Público |
 | `/anillos` | Catálogo general de anillos | Público |
 | `/pulseras` | Catálogo de pulseras | Público |
 | `/productos/[slug]` | Detalle de un producto | Público |
