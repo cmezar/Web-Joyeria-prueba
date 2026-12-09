@@ -93,7 +93,7 @@ Seleccionar TypeScript y una plantilla mínima durante el asistente.
 CSS y dependencias instaladas. La compilación `npm run build` finalizó
 correctamente y generó `joyeria/dist/`.
 
-### 4. Inicializar Git y la configuración básica — PENDIENTE — Agente DevOps
+### 4. Inicializar Git y la configuración básica — COMPLETADO — Agente DevOps
 
 **Propósito:** Proteger el código y evitar subir dependencias, compilados o
 secretos.
@@ -105,6 +105,10 @@ git init
 Crear `.gitignore` con `node_modules/`, `dist/`, `.env` y `.env.*`.
 
 **Dependencias:** Paso 3.
+
+**Verificación realizada:** El repositorio Git ya existe en la raíz, no se
+creó un repositorio anidado dentro de `joyeria/`, y los archivos generados de
+Astro/Node y los secretos están excluidos mediante `.gitignore`.
 
 ## Fase 2: modelo y contenido
 

@@ -67,9 +67,9 @@ El sitio **no** incluirá en esta etapa:
 
 ## Siguiente paso
 
-El proyecto Astro ya fue creado en `joyeria/` y su compilación fue verificada
-correctamente. El siguiente paso es inicializar Git y la configuración básica,
-correspondiente al paso 4 del plan:
+El proyecto Astro ya fue creado en `joyeria/`, su compilación fue verificada y
+la configuración Git ya está lista. El siguiente paso es definir el modelo de
+producto, correspondiente al paso 5 del plan.
 
 ```powershell
 node --version
