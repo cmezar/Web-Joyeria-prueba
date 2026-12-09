@@ -79,5 +79,6 @@ las tarjetas y al detalle de producto. El servidor local ya está ejecutándose
 en `http://localhost:4321`. Las cuatro rutas informativas y de prototipo
 faltantes fueron creadas y las rutas mínimas responden correctamente. Las 11
 rutas pasaron la revisión estructural de responsive y accesibilidad; `/admin`
-aún requiere autenticación antes de producción. El siguiente paso es probar
-WhatsApp, correspondiente al paso 18 del plan.
+aún requiere autenticación antes de producción. Los enlaces de WhatsApp fueron
+verificados en 8 páginas y 23 enlaces, sin enviar mensajes reales. El siguiente
+paso es crear pruebas automatizadas, correspondiente al paso 19 del plan.

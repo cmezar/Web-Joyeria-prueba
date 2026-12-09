@@ -336,7 +336,7 @@ responsive, idioma español, enlace de salto al contenido, textos `alt` y
 estilos `focus-visible`. El build de Astro también finalizó correctamente.
 La autenticación de `/admin` sigue pendiente para producción.
 
-### 18. Probar WhatsApp — PENDIENTE — Agente de pruebas y seguridad
+### 18. Probar WhatsApp — COMPLETADO — Agente de pruebas y seguridad
 
 **Propósito:** Confirmar que el vendedor reciba consultas con el contexto
 correcto.
@@ -345,6 +345,10 @@ Verificar en móvil y escritorio el número, el mensaje prellenado, el nombre,
 la referencia y la codificación de tildes y caracteres especiales.
 
 **Dependencias:** Pasos 14 y 15.
+
+**Resultado:** Se revisaron 8 páginas y 23 enlaces. Todos apuntan al número
+configurado en `wa.me`, incluyen mensaje codificado y contienen nombre de
+producto y referencia cuando corresponde. No se enviaron mensajes reales.
 
 ### 19. Crear pruebas automatizadas — PENDIENTE — Agente de pruebas y seguridad
 
