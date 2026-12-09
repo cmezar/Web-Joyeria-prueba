@@ -246,7 +246,7 @@ precio y disponibilidad.
 
 ## Fase 4: contacto por WhatsApp
 
-### 12. Configurar el número del vendedor — PENDIENTE — Agente de integración
+### 12. Configurar el número del vendedor — BLOQUEADO — Agente de integración
 
 **Propósito:** Definir el destino de las consultas sin implementar ventas.
 
@@ -255,6 +255,11 @@ Usar formato internacional sin `+`, espacios ni guiones, por ejemplo
 en el código.
 
 **Dependencias:** Paso 1 y número real del vendedor.
+
+**Preparación realizada:** Se creó `joyeria/.env.example` con la variable
+`PUBLIC_WHATSAPP_PHONE` y el normalizador en `joyeria/src/config/contact.ts`.
+Falta completar la variable con el número real del vendedor en un archivo
+local `.env`; no se debe inventar ni versionar ese número.
 
 ### 13. Crear el generador de enlaces — PENDIENTE — Agente de integración
 
