@@ -1,7 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { products } from '../../data/products';
-import { generateWhatsAppProductLink } from '../../config/contact';
 
 export function getStaticPaths() {
   return products.map((product) => ({
@@ -19,7 +18,6 @@ const price = new Intl.NumberFormat('es-CL', {
 
 const categoryPath = `/${product.categoria}`;
 const categoryLabel = product.categoria.replaceAll('-', ' ');
-const whatsappLink = generateWhatsAppProductLink({ productName: product.nombre, productRef: product.id });
 ---
 
 <Layout title={`${product.nombre} | Emporio Joyas`} description={product.descripcion}>
@@ -60,7 +58,6 @@ const whatsappLink = generateWhatsAppProductLink({ productName: product.nombre, 
         </dl>
 
         <p class="mt-8 rounded-xl bg-amber-50 p-4 text-sm leading-6 text-amber-950">Consulta disponibilidad, medidas y detalles de esta pieza directamente con nuestro equipo.</p>
-        <a href={whatsappLink} target="_blank" rel="noopener noreferrer" aria-label={`Consultar ${product.nombre} por WhatsApp`} class="mt-5 inline-flex w-full items-center justify-center rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">Consultar por WhatsApp</a>
       </div>
     </div>
   </article>

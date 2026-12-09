@@ -101,8 +101,9 @@ La generación de enlaces está en:
 src/config/contact.ts
 ```
 
-Los botones aparecen en tarjetas y detalles, con nombre y referencia del
-producto en el mensaje.
+El contacto se realiza mediante un botón flotante global, visible en todas las
+rutas mientras el visitante navega o hace scroll. El mensaje general se abre
+en WhatsApp con el número configurado.
 
 ## Información de contacto
 
