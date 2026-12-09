@@ -1,16 +1,12 @@
 ---
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <section class="mx-auto max-w-7xl px-6 py-24 text-center sm:py-32">
+    <p class="text-sm font-semibold uppercase tracking-[0.3em] text-amber-700">Colección seleccionada</p>
+    <h1 class="mx-auto mt-5 max-w-3xl text-4xl font-semibold tracking-tight text-stone-900 sm:text-6xl">Joyas para momentos extraordinarios</h1>
+    <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-stone-600">Explora nuestra colección y consulta directamente con el vendedor por WhatsApp.</p>
+    <a href="/anillos-de-compromiso" class="mt-9 inline-flex rounded-full bg-stone-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900">Explorar colección</a>
+  </section>
+</Layout>

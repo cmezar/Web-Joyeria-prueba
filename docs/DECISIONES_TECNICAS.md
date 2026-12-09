@@ -70,5 +70,6 @@ El sitio **no** incluirá en esta etapa:
 El proyecto Astro ya fue creado en `joyeria/`, su compilación fue verificada y
 la configuración Git ya está lista. El modelo de producto fue definido en
 `joyeria/src/types/product.ts`. La estructura de carpetas, el catálogo de
-prueba y placeholders locales también fueron creados. El siguiente paso es
-crear el layout global, correspondiente al paso 9 del plan.
+prueba, placeholders locales y layout global también fueron creados. El
+siguiente paso es implementar el catálogo y sus filtros, correspondiente al
+paso 10 del plan.

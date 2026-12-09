@@ -205,7 +205,7 @@ Las rutas públicas deben poder navegarse sin autenticación. `/admin` debe
 quedar protegida y su implementación administrativa completa se planificará
 después del MVP del catálogo.
 
-### 9. Crear el layout global — PENDIENTE — Agente UX/UI / frontend
+### 9. Crear el layout global — COMPLETADO — Agente UX/UI / frontend
 
 **Propósito:** Construir la estructura compartida por todas las páginas.
 
@@ -213,6 +213,10 @@ Implementar cabecera, marca, navegación, menú de categorías, contenedor
 responsive y pie de página.
 
 **Dependencias:** Pasos 3 y 6.
+
+**Resultado:** Layout reutilizable creado en `joyeria/src/layouts/Layout.astro`
+con cabecera, navegación, enlace de salto al contenido, metadatos, contenedor
+responsive y pie de página.
 
 ### 10. Implementar catálogo y filtros — PENDIENTE — Agente frontend
 
