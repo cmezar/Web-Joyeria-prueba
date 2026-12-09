@@ -1,0 +1,64 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { products } from '../../data/products';
+
+export function getStaticPaths() {
+  return products.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+const price = new Intl.NumberFormat('es-CL', {
+  style: 'currency',
+  currency: product.moneda,
+  maximumFractionDigits: 0,
+}).format(product.precio);
+
+const categoryPath = `/${product.categoria}`;
+const categoryLabel = product.categoria.replaceAll('-', ' ');
+---
+
+<Layout title={`${product.nombre} | Lúmina Joyas`} description={product.descripcion}>
+  <article class="mx-auto max-w-7xl px-6 py-12 sm:py-16">
+    <nav aria-label="Ruta de navegación" class="mb-8 text-sm text-stone-500">
+      <a href="/" class="hover:text-amber-700">Inicio</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href={categoryPath} class="capitalize hover:text-amber-700">{categoryLabel}</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span class="text-stone-800">{product.nombre}</span>
+    </nav>
+
+    <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
+      <div class="grid gap-4 sm:grid-cols-2">
+        {product.imagenes.map((image, index) => (
+          <div class:list={['overflow-hidden rounded-2xl bg-stone-100', index === 0 && 'sm:col-span-2']}>
+            <img
+              src={image.src}
+              alt={image.alt}
+              width={image.width ?? 800}
+              height={image.height ?? 800}
+              class="h-full w-full object-cover"
+            />
+          </div>
+        ))}
+      </div>
+
+      <div class="lg:sticky lg:top-8">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">{product.material}</p>
+        <h1 class="mt-4 text-4xl font-semibold tracking-tight text-stone-900">{product.nombre}</h1>
+        <p class="mt-5 text-3xl font-semibold text-stone-900">{price}</p>
+        <p class="mt-6 text-lg leading-8 text-stone-600">{product.descripcion}</p>
+
+        <dl class="mt-8 divide-y divide-stone-200 border-y border-stone-200 text-sm">
+          <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Material</dt><dd class="font-medium text-stone-900">{product.material}</dd></div>
+          <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Referencia</dt><dd class="font-medium text-stone-900">{product.id}</dd></div>
+          <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Disponibilidad</dt><dd class="font-medium text-stone-900">{product.disponibilidad === 'disponible' ? 'Disponible' : product.disponibilidad === 'agotado' ? 'Agotado' : 'Bajo pedido'}</dd></div>
+        </dl>
+
+        <p class="mt-8 rounded-xl bg-amber-50 p-4 text-sm leading-6 text-amber-950">Consulta disponibilidad, medidas y detalles de esta pieza directamente con nuestro equipo.</p>
+      </div>
+    </div>
+  </article>
+</Layout>

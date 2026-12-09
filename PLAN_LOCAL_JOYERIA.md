@@ -231,7 +231,7 @@ material, precio y disponibilidad, además de un estado vacío.
 destacado agregado al inicio y páginas filtradas creadas para anillos de
 compromiso, aros, colgantes, anillos, pulseras y perlas.
 
-### 11. Implementar el detalle del producto — PENDIENTE — Agente frontend
+### 11. Implementar el detalle del producto — COMPLETADO — Agente frontend
 
 **Propósito:** Mostrar información completa y permitir compartir una pieza.
 
@@ -239,6 +239,10 @@ Crear una ruta como `/producto/[id]` con galería, descripción, materiales,
 precio, disponibilidad y metadatos SEO.
 
 **Dependencias:** Pasos 7, 8, 9 y 10.
+
+**Resultado:** Ruta dinámica `/productos/[slug]` creada con generación estática
+para los 18 productos, galería, breadcrumb, descripción, material, referencia,
+precio y disponibilidad.
 
 ## Fase 4: contacto por WhatsApp
 
