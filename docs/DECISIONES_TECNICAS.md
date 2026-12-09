@@ -83,5 +83,5 @@ aún requiere autenticación antes de producción. Los enlaces de WhatsApp fuero
 verificados en 8 páginas y 23 enlaces, sin enviar mensajes reales. Se crearon
 pruebas automatizadas con Vitest: 5 pruebas pasaron correctamente y el build
 también fue exitoso. Vitest fue actualizado a `5.1.2` para corregir las
-vulnerabilidades detectadas y `npm audit` finaliza con 0 vulnerabilidades. El
-siguiente paso es documentar el proyecto, correspondiente al paso 20 del plan.
+vulnerabilidades detectadas y `npm audit` finaliza con 0 vulnerabilidades. La
+documentación del proyecto quedó disponible en `joyeria/README.md`.

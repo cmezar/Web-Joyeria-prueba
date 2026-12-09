@@ -1,43 +1,128 @@
-# Astro Starter Kit: Minimal
+# Lúmina Joyas
 
-```sh
-npm create astro@latest -- --template minimal
+Catálogo público de joyería construido con Astro, TypeScript y Tailwind CSS.
+Permite consultar productos y contactar al vendedor por WhatsApp. No incluye
+venta en línea, carrito ni pagos.
+
+## Requisitos
+
+- Node.js LTS.
+- npm.
+- Número de WhatsApp del vendedor en formato internacional.
+
+Verificar:
+
+```powershell
+node --version
+npm --version
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Instalación
 
-## 🚀 Project Structure
+Desde esta carpeta (`joyeria/`):
 
-Inside of your Astro project, you'll see the following folders and files:
+```powershell
+npm install
+Copy-Item .env.example .env
+```
+
+Editar `.env` y completar:
+
+```env
+PUBLIC_WHATSAPP_PHONE=56912345678
+```
+
+Usar código de país, sin `+`, espacios ni guiones. Nunca subir `.env`.
+
+## Ejecución local
+
+```powershell
+npm run dev
+```
+
+Abrir `http://localhost:4321`.
+
+## Rutas
 
 ```text
 /
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+/anillos-de-compromiso
+/aros
+/colgantes
+/anillos
+/pulseras
+/productos/[slug]
+/nosotros
+/contacto
+/admin
+/politica-de-privacidad
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+`/admin` es una pantalla de prototipo. Antes de producción debe incorporar
+autenticación y autorización por roles.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Modificar el catálogo
 
-Any static assets, like images, can be placed in the `public/` directory.
+Los productos están en:
 
-## 🧞 Commands
+```text
+src/data/products.ts
+```
 
-All commands are run from the root of the project, from a terminal:
+El tipo está en:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+```text
+src/types/product.ts
+```
 
-## 👀 Want to learn more?
+Para agregar un producto:
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+1. Crear `id` y `slug` únicos.
+2. Elegir una categoría válida.
+3. Definir nombre, descripción, material, precio, moneda y disponibilidad.
+4. Agregar al menos una imagen con `src` y `alt` descriptivo.
+5. Guardar la imagen en `public/images/products/`.
+6. Verificar con `npm run build`.
+
+Los placeholders SVG deben reemplazarse por fotografías autorizadas,
+preferentemente optimizadas en WebP o AVIF.
+
+## WhatsApp
+
+La generación de enlaces está en:
+
+```text
+src/config/contact.ts
+```
+
+Los botones aparecen en tarjetas y detalles, con nombre y referencia del
+producto en el mensaje.
+
+## Pruebas y build
+
+```powershell
+npm test
+npm run build
+npm run preview
+npm audit
+```
+
+## Estructura
+
+```text
+src/
+├── components/       # Componentes visuales
+├── config/            # Configuración de contacto
+├── data/              # Catálogo local
+├── layouts/           # Layout global
+├── pages/             # Rutas
+├── styles/            # Estilos globales
+└── types/             # Tipos TypeScript
+public/images/         # Imágenes del catálogo
+```
+
+## Estado
+
+El catálogo, rutas principales, WhatsApp y pruebas están implementados. Antes
+de publicar deben completarse la autenticación de `/admin`, la revisión legal
+de privacidad y el reemplazo de imágenes de prueba por material autorizado.

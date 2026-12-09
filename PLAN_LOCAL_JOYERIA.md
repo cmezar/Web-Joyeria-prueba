@@ -364,7 +364,7 @@ categoría, slug inexistente, normalización del teléfono, codificación del
 mensaje y validación de número vacío. El build también pasó y `npm audit`
 finaliza ahora con 0 vulnerabilidades.
 
-### 20. Documentar el proyecto — PENDIENTE — Agente DevOps
+### 20. Documentar el proyecto — COMPLETADO — Agente DevOps
 
 **Propósito:** Permitir que otra persona instale, ejecute y actualice el
 catálogo.
@@ -373,6 +373,10 @@ Crear `README.md` con requisitos, instalación, `npm run dev`, URL local,
 ubicación del catálogo, formato de productos, WhatsApp, pruebas y compilación.
 
 **Dependencias:** Todos los pasos anteriores.
+
+**Resultado:** `joyeria/README.md` documenta requisitos, instalación, variables
+de entorno, ejecución local, rutas, catálogo, WhatsApp, pruebas, build y
+estado del proyecto.
 
 ## Orden mínimo de ejecución
 
