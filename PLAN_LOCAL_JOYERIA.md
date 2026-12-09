@@ -199,6 +199,7 @@ El frontend debe implementar como mínimo estas rutas:
 /reparaciones
 /tasacion
 /anillos
+/anillos-para-el
 /pulseras
 /productos/[slug]
 /nosotros

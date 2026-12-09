@@ -8,6 +8,7 @@ export type ProductCategory =
   | 'collares-con-perlas'
   | 'colleras'
   | 'anillos'
+  | 'anillos-para-el'
   | 'pulseras'
   | 'perlas';
 
