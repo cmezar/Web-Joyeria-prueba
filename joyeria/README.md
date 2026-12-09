@@ -98,6 +98,14 @@ src/config/contact.ts
 Los botones aparecen en tarjetas y detalles, con nombre y referencia del
 producto en el mensaje.
 
+## Información de contacto
+
+- Correo: `emporiojoyas@emporiojoyas.cl`
+- Teléfonos: `+56 9984 09273` y `222691585`
+- Dirección: Pedro de Valdivia 3474, local 63 B, Caracol Ñuñoa Centro, último
+  piso, ascensor.
+- Atención: solo previa cita telefónica.
+
 ## Pruebas y build
 
 ```powershell
