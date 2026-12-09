@@ -82,6 +82,6 @@ rutas pasaron la revisión estructural de responsive y accesibilidad; `/admin`
 aún requiere autenticación antes de producción. Los enlaces de WhatsApp fueron
 verificados en 8 páginas y 23 enlaces, sin enviar mensajes reales. Se crearon
 pruebas automatizadas con Vitest: 5 pruebas pasaron correctamente y el build
-también fue exitoso. `npm install` reportó 3 vulnerabilidades de dependencias,
-que deben revisarse antes de producción. El siguiente paso es documentar el
-proyecto, correspondiente al paso 20 del plan.
+también fue exitoso. Vitest fue actualizado a `5.1.2` para corregir las
+vulnerabilidades detectadas y `npm audit` finaliza con 0 vulnerabilidades. El
+siguiente paso es documentar el proyecto, correspondiente al paso 20 del plan.

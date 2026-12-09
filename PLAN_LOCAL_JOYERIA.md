@@ -361,9 +361,8 @@ limpieza del teléfono y codificación del mensaje.
 
 **Resultado:** Vitest configurado con 5 pruebas exitosas para filtrado por
 categoría, slug inexistente, normalización del teléfono, codificación del
-mensaje y validación de número vacío. El build también pasó. `npm install`
-reportó 3 vulnerabilidades de dependencias (1 moderada y 2 críticas), que
-deben revisarse antes de producción sin usar `--force` automáticamente.
+mensaje y validación de número vacío. El build también pasó y `npm audit`
+finaliza ahora con 0 vulnerabilidades.
 
 ### 20. Documentar el proyecto — PENDIENTE — Agente DevOps
 
