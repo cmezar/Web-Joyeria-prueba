@@ -31,6 +31,7 @@ El sitio permitirá:
 | `/collares-con-perlas` | Catálogo de collares con perlas | Público |
 | `/colleras` | Catálogo de colleras | Público |
 | `/reparaciones` | Servicio de reparación y mantenimiento | Público |
+| `/tasacion` | Servicio de reporte y tasación de joyas | Público |
 | `/anillos` | Catálogo general de anillos | Público |
 | `/pulseras` | Catálogo de pulseras | Público |
 | `/productos/[slug]` | Detalle de un producto | Público |

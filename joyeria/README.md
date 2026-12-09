@@ -54,6 +54,7 @@ Abrir `http://localhost:4321`.
 /collares-con-perlas
 /colleras
 /reparaciones
+/tasacion
 /anillos
 /pulseras
 /productos/[slug]

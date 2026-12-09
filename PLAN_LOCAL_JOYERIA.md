@@ -197,6 +197,7 @@ El frontend debe implementar como mínimo estas rutas:
 /collares-con-perlas
 /colleras
 /reparaciones
+/tasacion
 /anillos
 /pulseras
 /productos/[slug]
