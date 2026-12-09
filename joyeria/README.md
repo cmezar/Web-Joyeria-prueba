@@ -1,6 +1,6 @@
-# Lúmina Joyas
+# Emporio Joyas
 
-Catálogo público de joyería construido con Astro, TypeScript y Tailwind CSS.
+Catálogo público de Emporio Joyas construido con Astro, TypeScript y Tailwind CSS.
 Permite consultar productos y contactar al vendedor por WhatsApp. No incluye
 venta en línea, carrito ni pagos.
 
