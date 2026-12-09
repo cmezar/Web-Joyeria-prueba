@@ -80,5 +80,8 @@ en `http://localhost:4321`. Las cuatro rutas informativas y de prototipo
 faltantes fueron creadas y las rutas mínimas responden correctamente. Las 11
 rutas pasaron la revisión estructural de responsive y accesibilidad; `/admin`
 aún requiere autenticación antes de producción. Los enlaces de WhatsApp fueron
-verificados en 8 páginas y 23 enlaces, sin enviar mensajes reales. El siguiente
-paso es crear pruebas automatizadas, correspondiente al paso 19 del plan.
+verificados en 8 páginas y 23 enlaces, sin enviar mensajes reales. Se crearon
+pruebas automatizadas con Vitest: 5 pruebas pasaron correctamente y el build
+también fue exitoso. `npm install` reportó 3 vulnerabilidades de dependencias,
+que deben revisarse antes de producción. El siguiente paso es documentar el
+proyecto, correspondiente al paso 20 del plan.

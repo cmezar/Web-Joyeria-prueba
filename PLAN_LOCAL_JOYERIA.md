@@ -350,7 +350,7 @@ la referencia y la codificación de tildes y caracteres especiales.
 configurado en `wa.me`, incluyen mensaje codificado y contienen nombre de
 producto y referencia cuando corresponde. No se enviaron mensajes reales.
 
-### 19. Crear pruebas automatizadas — PENDIENTE — Agente de pruebas y seguridad
+### 19. Crear pruebas automatizadas — COMPLETADO — Agente de pruebas y seguridad
 
 **Propósito:** Evitar regresiones en funciones importantes.
 
@@ -358,6 +358,12 @@ Probar filtrado por categoría, producto inexistente, generación del enlace,
 limpieza del teléfono y codificación del mensaje.
 
 **Dependencias:** Pasos 7, 10 y 13.
+
+**Resultado:** Vitest configurado con 5 pruebas exitosas para filtrado por
+categoría, slug inexistente, normalización del teléfono, codificación del
+mensaje y validación de número vacío. El build también pasó. `npm install`
+reportó 3 vulnerabilidades de dependencias (1 moderada y 2 críticas), que
+deben revisarse antes de producción sin usar `--force` automáticamente.
 
 ### 20. Documentar el proyecto — PENDIENTE — Agente DevOps
 

@@ -23,6 +23,19 @@ export function generateWhatsAppProductLink({
     throw new Error('PUBLIC_WHATSAPP_PHONE no está configurado.');
   }
 
+  return buildWhatsAppProductLink(phone, { productName, productRef, productUrl });
+}
+
+/** Versión pura para pruebas y usos que reciben el teléfono explícitamente. */
+export function buildWhatsAppProductLink(
+  phone: string,
+  { productName, productRef, productUrl }: WhatsAppProductLinkOptions,
+): string {
+  const normalizedPhone = normalizeWhatsAppPhone(phone);
+  if (!normalizedPhone) {
+    throw new Error('El número de WhatsApp no puede estar vacío.');
+  }
+
   const message = [
     'Hola, me interesa este producto:',
     `Producto: ${productName}`,
@@ -30,5 +43,5 @@ export function generateWhatsAppProductLink({
     ...(productUrl ? [`Enlace: ${productUrl}`] : []),
   ].join('\n');
 
-  return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${normalizedPhone}?text=${encodeURIComponent(message)}`;
 }
