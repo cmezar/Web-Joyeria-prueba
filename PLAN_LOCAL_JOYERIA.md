@@ -274,7 +274,7 @@ Usar el formato `https://wa.me/NUMERO?text=MENSAJE_CODIFICADO` y aplicar
 `joyeria/src/config/contact.ts`. Limpia el teléfono, codifica el mensaje e
 incluye nombre, referencia y URL opcional del producto.
 
-### 14. Agregar botones de WhatsApp — PENDIENTE — Agente de integración
+### 14. Agregar botones de WhatsApp — COMPLETADO — Agente de integración
 
 **Propósito:** Permitir que el visitante consulte al vendedor desde cualquier
 producto.
@@ -283,6 +283,10 @@ Agregar botones en las tarjetas y en el detalle. Usar `target="_blank"`,
 `rel="noopener noreferrer"` y un `aria-label` descriptivo.
 
 **Dependencias:** Pasos 10, 11 y 13.
+
+**Resultado:** Botones de consulta agregados a las tarjetas del catálogo y al
+detalle de cada producto, con `target="_blank"`, `rel="noopener noreferrer"`
+y etiquetas accesibles.
 
 ## Fase 5: ejecución y validación
 
