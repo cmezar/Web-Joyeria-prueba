@@ -1,8 +1,12 @@
 /** Categorías disponibles en las rutas públicas del catálogo. */
 export type ProductCategory =
   | 'anillos-de-compromiso'
+  | 'argollas-de-matrimonio'
   | 'aros'
+  | 'aros-recien-nacido'
   | 'colgantes'
+  | 'collares-con-perlas'
+  | 'colleras'
   | 'anillos'
   | 'pulseras'
   | 'perlas';

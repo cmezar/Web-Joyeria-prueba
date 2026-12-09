@@ -47,8 +47,12 @@ Abrir `http://localhost:4321`.
 ```text
 /
 /anillos-de-compromiso
+/argollas-de-matrimonio
 /aros
+/aros-recien-nacido
 /colgantes
+/collares-con-perlas
+/colleras
 /anillos
 /pulseras
 /productos/[slug]

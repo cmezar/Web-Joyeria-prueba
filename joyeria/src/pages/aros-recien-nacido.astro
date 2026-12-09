@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Aros recién nacido" description="Aros delicados y apropiados para los primeros momentos." products={products.filter((product) => product.categoria === 'aros-recien-nacido')} />

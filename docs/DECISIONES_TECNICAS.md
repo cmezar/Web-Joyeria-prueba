@@ -24,8 +24,12 @@ El sitio permitirá:
 |---|---|---|
 | `/` | Inicio y presentación del catálogo | Público |
 | `/anillos-de-compromiso` | Catálogo de anillos de compromiso | Público |
+| `/argollas-de-matrimonio` | Catálogo de argollas de matrimonio | Público |
 | `/aros` | Catálogo de aros | Público |
+| `/aros-recien-nacido` | Catálogo de aros recién nacido | Público |
 | `/colgantes` | Catálogo de colgantes | Público |
+| `/collares-con-perlas` | Catálogo de collares con perlas | Público |
+| `/colleras` | Catálogo de colleras | Público |
 | `/anillos` | Catálogo general de anillos | Público |
 | `/pulseras` | Catálogo de pulseras | Público |
 | `/productos/[slug]` | Detalle de un producto | Público |

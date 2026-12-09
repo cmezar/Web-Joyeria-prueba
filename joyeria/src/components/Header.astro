@@ -1,13 +1,4 @@
 ---
-const navigation = [
-  { href: '/', label: 'Inicio' },
-  { href: '/anillos-de-compromiso', label: 'Compromiso' },
-  { href: '/aros', label: 'Aros' },
-  { href: '/colgantes', label: 'Colgantes' },
-  { href: '/anillos', label: 'Anillos' },
-  { href: '/pulseras', label: 'Pulseras' },
-];
-
 const currentPath = Astro.url.pathname;
 ---
 
@@ -18,20 +9,36 @@ const currentPath = Astro.url.pathname;
     </a>
     <nav aria-label="Navegación principal">
       <ul class="flex flex-wrap items-center justify-end gap-x-5 gap-y-2 text-sm text-stone-600">
-        {navigation.map((item) => (
-          <li>
-            <a
-              href={item.href}
-              class:list={[
-                'transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700',
-                { 'font-semibold text-amber-700': currentPath === item.href },
-              ]}
-              aria-current={currentPath === item.href ? 'page' : undefined}
-            >
-              {item.label}
-            </a>
-          </li>
-        ))}
+        <li><a href="/" class="transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700" aria-current={currentPath === '/' ? 'page' : undefined}>Inicio</a></li>
+        <li>
+          <details class="group relative">
+            <summary class="cursor-pointer list-none transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700">Anillos <span aria-hidden="true">⌄</span></summary>
+            <ul class="absolute right-0 z-20 mt-3 min-w-56 rounded-xl border border-stone-200 bg-white p-2 shadow-lg">
+              <li><a href="/argollas-de-matrimonio" class="block rounded-lg px-3 py-2 hover:bg-stone-100 hover:text-amber-700">Argollas de matrimonio</a></li>
+              <li><a href="/anillos-de-compromiso" class="block rounded-lg px-3 py-2 hover:bg-stone-100 hover:text-amber-700">Anillos de compromiso</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="group relative">
+            <summary class="cursor-pointer list-none transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700">Aros <span aria-hidden="true">⌄</span></summary>
+            <ul class="absolute right-0 z-20 mt-3 min-w-52 rounded-xl border border-stone-200 bg-white p-2 shadow-lg">
+              <li><a href="/aros-recien-nacido" class="block rounded-lg px-3 py-2 hover:bg-stone-100 hover:text-amber-700">Aros recién nacido</a></li>
+              <li><a href="/aros" class="block rounded-lg px-3 py-2 hover:bg-stone-100 hover:text-amber-700">Aros</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="group relative">
+            <summary class="cursor-pointer list-none transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700">Collares <span aria-hidden="true">⌄</span></summary>
+            <ul class="absolute right-0 z-20 mt-3 min-w-52 rounded-xl border border-stone-200 bg-white p-2 shadow-lg">
+              <li><a href="/collares-con-perlas" class="block rounded-lg px-3 py-2 hover:bg-stone-100 hover:text-amber-700">Collares con perlas</a></li>
+              <li><a href="/colgantes" class="block rounded-lg px-3 py-2 hover:bg-stone-100 hover:text-amber-700">Colgantes</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="/colleras" class="transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700" aria-current={currentPath === '/colleras' ? 'page' : undefined}>Colleras</a></li>
+        <li><a href="/pulseras" class="transition-colors hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700" aria-current={currentPath === '/pulseras' ? 'page' : undefined}>Pulseras</a></li>
       </ul>
     </nav>
   </div>

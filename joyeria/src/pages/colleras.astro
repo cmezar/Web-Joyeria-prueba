@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Colleras" description="Accesorios seleccionados para completar una presentación elegante." products={products.filter((product) => product.categoria === 'colleras')} />
