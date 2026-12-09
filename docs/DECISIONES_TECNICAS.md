@@ -77,6 +77,7 @@ mediante `joyeria/.env.example` y el número real fue configurado localmente en
 `joyeria/src/config/contact.ts`. Los botones de WhatsApp ya fueron agregados a
 las tarjetas y al detalle de producto. El servidor local ya está ejecutándose
 en `http://localhost:4321`. Las cuatro rutas informativas y de prototipo
-faltantes fueron creadas y las rutas mínimas responden correctamente. El paso
-17 puede repetirse ahora sobre el conjunto completo; `/admin` aún requiere
-autenticación antes de producción.
+faltantes fueron creadas y las rutas mínimas responden correctamente. Las 11
+rutas pasaron la revisión estructural de responsive y accesibilidad; `/admin`
+aún requiere autenticación antes de producción. El siguiente paso es probar
+WhatsApp, correspondiente al paso 18 del plan.

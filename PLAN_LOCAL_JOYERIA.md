@@ -321,7 +321,7 @@ de categorías y un detalle de producto. Respondieron `404` las rutas
 Las cuatro rutas faltantes fueron implementadas con información de prueba y
 la verificación de navegación fue repetida correctamente.
 
-### 17. Probar responsive y accesibilidad — BLOQUEADO — Agente de pruebas y seguridad
+### 17. Probar responsive y accesibilidad — COMPLETADO — Agente de pruebas y seguridad
 
 **Propósito:** Garantizar una experiencia correcta en móvil, tablet y
 escritorio.
@@ -331,11 +331,10 @@ de botones, contraste y legibilidad.
 
 **Dependencias:** Paso 15.
 
-**Resultado parcial:** Las 7 rutas existentes pasaron la revisión estructural
-de viewport responsive, idioma español, enlace de salto al contenido, textos
-`alt` y estilos `focus-visible`. El paso queda bloqueado hasta implementar y
-revisar también `/nosotros`, `/contacto`, `/admin` y
-`/politica-de-privacidad`.
+**Resultado:** Las 11 rutas mínimas pasaron la revisión estructural de viewport
+responsive, idioma español, enlace de salto al contenido, textos `alt` y
+estilos `focus-visible`. El build de Astro también finalizó correctamente.
+La autenticación de `/admin` sigue pendiente para producción.
 
 ### 18. Probar WhatsApp — PENDIENTE — Agente de pruebas y seguridad
 
