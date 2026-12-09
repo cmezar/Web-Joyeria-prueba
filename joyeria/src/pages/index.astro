@@ -1,7 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ProductGrid from '../components/ProductGrid.astro';
+import HomeCategorySection from '../components/HomeCategorySection.astro';
 import { products } from '../data/products';
+
+const byCategory = (category: string) => products.filter((product) => product.categoria === category);
 ---
 
 <Layout>
@@ -11,8 +13,61 @@ import { products } from '../data/products';
     <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-stone-600">Explora nuestra colección y consulta directamente con el vendedor por WhatsApp.</p>
     <a href="/anillos-de-compromiso" class="mt-9 inline-flex rounded-full bg-stone-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900">Explorar colección</a>
   </section>
-  <section class="mx-auto max-w-7xl px-6 pb-24" aria-labelledby="destacados">
-    <div class="mb-8 flex items-end justify-between gap-4"><div><p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Catálogo</p><h2 id="destacados" class="mt-2 text-3xl font-semibold text-stone-900">Piezas destacadas</h2></div><a href="/anillos" class="text-sm font-semibold text-stone-700 underline underline-offset-4 hover:text-amber-700">Ver colección</a></div>
-    <ProductGrid products={products.slice(0, 6)} />
+  <section class="mx-auto max-w-7xl px-6 pb-24" aria-labelledby="catalogo-por-coleccion">
+    <div class="border-b border-stone-200 py-16 sm:py-20">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Catálogo por colección</p>
+      <h2 id="catalogo-por-coleccion" class="mt-3 text-3xl font-semibold tracking-tight text-stone-900 sm:text-4xl">Encuentra la joya para cada ocasión</h2>
+      <p class="mt-4 max-w-2xl text-lg leading-8 text-stone-600">Explora nuestras colecciones mientras recorres la página. Cada sección presenta una selección inicial y te permite acceder al catálogo completo.</p>
+    </div>
+
+    <div id="matrimonio">
+      <div class="border-t-0 py-16 sm:py-20">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección</p>
+        <h2 class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Matrimonio</h2>
+        <p class="mt-4 max-w-2xl text-lg leading-8 text-stone-600">Piezas para celebrar el compromiso, la unión y los momentos que se vuelven para siempre.</p>
+      </div>
+      <HomeCategorySection title="Anillos de compromiso" description="Diseños para acompañar una decisión importante." href="/anillos-de-compromiso" products={byCategory('anillos-de-compromiso')} />
+      <HomeCategorySection title="Anillos de matrimonio" description="Argollas para celebrar una unión para toda la vida." href="/argollas-de-matrimonio" products={byCategory('argollas-de-matrimonio')} />
+    </div>
+
+    <div id="para-ellas">
+      <div class="border-t border-stone-200 py-16 sm:py-20">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección</p>
+        <h2 class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Para ellas</h2>
+        <p class="mt-4 max-w-2xl text-lg leading-8 text-stone-600">Detalles para expresar personalidad, estilo y elegancia en cada ocasión.</p>
+      </div>
+      <HomeCategorySection title="Anillos" href="/anillos" products={byCategory('anillos')} />
+      <HomeCategorySection title="Aros" href="/aros" products={byCategory('aros')} />
+      <HomeCategorySection title="Collares" href="/collares-con-perlas" products={byCategory('collares-con-perlas')} />
+      <HomeCategorySection title="Colgantes" href="/colgantes" products={byCategory('colgantes')} />
+    </div>
+
+    <div id="para-el">
+      <div class="border-t border-stone-200 py-16 sm:py-20">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección</p>
+        <h2 class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Para él</h2>
+        <p class="mt-4 max-w-2xl text-lg leading-8 text-stone-600">Diseños sobrios y accesorios seleccionados para completar su estilo.</p>
+      </div>
+      <HomeCategorySection title="Anillos" href="/anillos-para-el" products={byCategory('anillos-para-el')} />
+      <HomeCategorySection title="Colleras" href="/colleras" products={byCategory('colleras')} />
+      <HomeCategorySection title="Pulseras" href="/pulseras" products={byCategory('pulseras')} />
+    </div>
+
+    <section class="scroll-mt-32 border-t border-stone-200 py-16 sm:py-20" aria-labelledby="servicios">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Servicios Emporio Joyas</p>
+      <h2 id="servicios" class="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Reparaciones y Tasación</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        <article class="rounded-2xl bg-stone-900 p-7 text-white">
+          <h3 class="text-2xl font-semibold">Reparaciones</h3>
+          <p class="mt-4 leading-7 text-stone-300">Reparamos y mantenemos joyas de oro, plata y platino: soldaduras, ajustes, pulido, engaste, grabado y transformaciones.</p>
+          <a href="/reparaciones" class="mt-6 inline-flex rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-stone-900 hover:bg-amber-100">Ver más</a>
+        </article>
+        <article class="rounded-2xl bg-amber-50 p-7 text-stone-900">
+          <h3 class="text-2xl font-semibold">Tasación</h3>
+          <p class="mt-4 leading-7 text-stone-700">Solicita un reporte técnico y una valoración independiente para joyas, relojes, herencias, seguros y otros fines.</p>
+          <a href="/tasacion" class="mt-6 inline-flex rounded-full bg-stone-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-stone-700">Ver más</a>
+        </article>
+      </div>
+    </section>
   </section>
 </Layout>
