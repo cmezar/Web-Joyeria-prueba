@@ -155,6 +155,28 @@ de una base de datos o CMS.
 
 ## Fase 3: interfaz
 
+### Rutas mínimas obligatorias
+
+El frontend debe implementar como mínimo estas rutas:
+
+```text
+/
+/anillos-de-compromiso
+/aros
+/colgantes
+/anillos
+/pulseras
+/productos/[slug]
+/nosotros
+/contacto
+/admin              # protegida
+/politica-de-privacidad
+```
+
+Las rutas públicas deben poder navegarse sin autenticación. `/admin` debe
+quedar protegida y su implementación administrativa completa se planificará
+después del MVP del catálogo.
+
 ### 9. Crear el layout global — PENDIENTE — Agente UX/UI / frontend
 
 **Propósito:** Construir la estructura compartida por todas las páginas.

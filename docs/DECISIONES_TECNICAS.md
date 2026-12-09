@@ -18,13 +18,33 @@ El sitio permitirá:
 - Compartir enlaces individuales de productos.
 - Adaptarse a móvil, tablet y escritorio.
 
+## Rutas mínimas obligatorias
+
+| Ruta | Propósito | Acceso |
+|---|---|---|
+| `/` | Inicio y presentación del catálogo | Público |
+| `/anillos-de-compromiso` | Catálogo de anillos de compromiso | Público |
+| `/aros` | Catálogo de aros | Público |
+| `/colgantes` | Catálogo de colgantes | Público |
+| `/anillos` | Catálogo general de anillos | Público |
+| `/pulseras` | Catálogo de pulseras | Público |
+| `/productos/[slug]` | Detalle de un producto | Público |
+| `/nosotros` | Información de la joyería | Público |
+| `/contacto` | Información y canales de contacto | Público |
+| `/admin` | Administración del catálogo | Protegido |
+| `/politica-de-privacidad` | Política de privacidad | Público |
+
+La ruta `/admin` debe ser un área protegida. No debe exponer funciones de
+edición ni datos administrativos a visitantes no autenticados.
+
 El sitio **no** incluirá en esta etapa:
 
 - Carrito de compras.
 - Pago en línea.
 - Gestión de usuarios.
 - Inventario en tiempo real.
-- Panel de administración.
+- Panel de administración completo, salvo la ruta base protegida `/admin`, que
+  queda reservada para una etapa posterior.
 - Base de datos o CMS.
 
 ## Stack seleccionado
