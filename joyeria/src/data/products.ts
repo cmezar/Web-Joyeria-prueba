@@ -11,7 +11,7 @@ export const products = [
     material: 'Oro blanco de 18k y diamante',
     precio: 1290000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/anillo-solitario-oro-blanco.webp', alt: 'Anillo solitario de oro blanco' }],
+    imagenes: [{ src: '/images/products/anillo-solitario-oro-blanco.webp.svg', alt: 'Anillo solitario de oro blanco' }],
     disponibilidad: 'disponible',
   },
   {
@@ -23,7 +23,7 @@ export const products = [
     material: 'Oro rosado de 18k y circonitas',
     precio: 890000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/anillo-halo-oro-rosado.webp', alt: 'Anillo halo de oro rosado' }],
+    imagenes: [{ src: '/images/products/anillo-halo-oro-rosado.webp.svg', alt: 'Anillo halo de oro rosado' }],
     disponibilidad: 'bajo-pedido',
   },
   {
@@ -35,7 +35,7 @@ export const products = [
     material: 'Platino y zafiros blancos',
     precio: 1750000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/anillo-tres-piedras-platino.webp', alt: 'Anillo de tres piedras de platino' }],
+    imagenes: [{ src: '/images/products/anillo-tres-piedras-platino.webp.svg', alt: 'Anillo de tres piedras de platino' }],
     disponibilidad: 'disponible',
   },
   {
@@ -47,7 +47,7 @@ export const products = [
     material: 'Oro amarillo de 18k',
     precio: 245000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/aros-argolla-oro-amarillo.webp', alt: 'Aros argolla de oro amarillo' }],
+    imagenes: [{ src: '/images/products/aros-argolla-oro-amarillo.webp.svg', alt: 'Aros argolla de oro amarillo' }],
     disponibilidad: 'disponible',
   },
   {
@@ -59,7 +59,7 @@ export const products = [
     material: 'Oro amarillo de 14k y perla cultivada',
     precio: 320000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/aros-pendientes-perla.webp', alt: 'Aros pendientes con perla' }],
+    imagenes: [{ src: '/images/products/aros-pendientes-perla.webp.svg', alt: 'Aros pendientes con perla' }],
     disponibilidad: 'disponible',
   },
   {
@@ -71,7 +71,7 @@ export const products = [
     material: 'Plata 925',
     precio: 78000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/aros-geometricos-plata.webp', alt: 'Aros geométricos de plata' }],
+    imagenes: [{ src: '/images/products/aros-geometricos-plata.webp.svg', alt: 'Aros geométricos de plata' }],
     disponibilidad: 'agotado',
   },
   {
@@ -83,7 +83,7 @@ export const products = [
     material: 'Oro amarillo de 18k',
     precio: 210000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/colgante-corazon-oro.webp', alt: 'Colgante de corazón en oro' }],
+    imagenes: [{ src: '/images/products/colgante-corazon-oro.webp.svg', alt: 'Colgante de corazón en oro' }],
     disponibilidad: 'disponible',
   },
   {
@@ -95,7 +95,7 @@ export const products = [
     material: 'Oro blanco de 18k y diamante',
     precio: 285000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/colgante-inicial-diamante.webp', alt: 'Colgante de inicial con diamante' }],
+    imagenes: [{ src: '/images/products/colgante-inicial-diamante.webp.svg', alt: 'Colgante de inicial con diamante' }],
     disponibilidad: 'bajo-pedido',
   },
   {
@@ -107,7 +107,7 @@ export const products = [
     material: 'Plata 925 y esmeralda natural',
     precio: 460000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/colgante-esmeralda-natural.webp', alt: 'Colgante con esmeralda natural' }],
+    imagenes: [{ src: '/images/products/colgante-esmeralda-natural.webp.svg', alt: 'Colgante con esmeralda natural' }],
     disponibilidad: 'disponible',
   },
   {
@@ -119,7 +119,7 @@ export const products = [
     material: 'Oro amarillo de 18k',
     precio: 390000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/anillo-sello-oro-amarillo.webp', alt: 'Anillo sello de oro amarillo' }],
+    imagenes: [{ src: '/images/products/anillo-sello-oro-amarillo.webp.svg', alt: 'Anillo sello de oro amarillo' }],
     disponibilidad: 'disponible',
   },
   {
@@ -131,7 +131,7 @@ export const products = [
     material: 'Oro blanco de 18k y zirconias',
     precio: 275000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/anillo-eternidad-zirconias.webp', alt: 'Anillo eternidad con zirconias' }],
+    imagenes: [{ src: '/images/products/anillo-eternidad-zirconias.webp.svg', alt: 'Anillo eternidad con zirconias' }],
     disponibilidad: 'disponible',
   },
   {
@@ -143,7 +143,7 @@ export const products = [
     material: 'Plata 925',
     precio: 65000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/anillo-plata-textura-martillada.webp', alt: 'Anillo de plata con textura martillada' }],
+    imagenes: [{ src: '/images/products/anillo-plata-textura-martillada.webp.svg', alt: 'Anillo de plata con textura martillada' }],
     disponibilidad: 'agotado',
   },
   {
@@ -155,7 +155,7 @@ export const products = [
     material: 'Oro amarillo de 18k',
     precio: 620000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/pulsera-eslabones-oro.webp', alt: 'Pulsera de eslabones de oro' }],
+    imagenes: [{ src: '/images/products/pulsera-eslabones-oro.webp.svg', alt: 'Pulsera de eslabones de oro' }],
     disponibilidad: 'disponible',
   },
   {
@@ -167,7 +167,7 @@ export const products = [
     material: 'Plata 925 y circonitas',
     precio: 185000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/pulsera-tennis-circonitas.webp', alt: 'Pulsera tennis con circonitas' }],
+    imagenes: [{ src: '/images/products/pulsera-tennis-circonitas.webp.svg', alt: 'Pulsera tennis con circonitas' }],
     disponibilidad: 'bajo-pedido',
   },
   {
@@ -179,7 +179,7 @@ export const products = [
     material: 'Cuero natural y plata 925',
     precio: 95000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/pulsera-cuero-plata.webp', alt: 'Pulsera de cuero y plata' }],
+    imagenes: [{ src: '/images/products/pulsera-cuero-plata.webp.svg', alt: 'Pulsera de cuero y plata' }],
     disponibilidad: 'disponible',
   },
   {
@@ -191,7 +191,7 @@ export const products = [
     material: 'Perlas Akoya y broche de oro',
     precio: 980000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/collar-perlas-akoya.webp', alt: 'Collar de perlas Akoya' }],
+    imagenes: [{ src: '/images/products/collar-perlas-akoya.webp.svg', alt: 'Collar de perlas Akoya' }],
     disponibilidad: 'disponible',
   },
   {
@@ -203,7 +203,7 @@ export const products = [
     material: 'Perla Tahitiana y plata 925',
     precio: 540000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/perla-tahitiana-colgante.webp', alt: 'Perla Tahitiana en colgante' }],
+    imagenes: [{ src: '/images/products/perla-tahitiana-colgante.webp.svg', alt: 'Perla Tahitiana en colgante' }],
     disponibilidad: 'bajo-pedido',
   },
   {
@@ -215,7 +215,7 @@ export const products = [
     material: 'Perlas cultivadas y oro blanco de 14k',
     precio: 730000,
     moneda: 'CLP',
-    imagenes: [{ src: '/images/products/set-perlas-cultivadas.webp', alt: 'Set de perlas cultivadas' }],
+    imagenes: [{ src: '/images/products/set-perlas-cultivadas.webp.svg', alt: 'Set de perlas cultivadas' }],
     disponibilidad: 'disponible',
   },
 ] satisfies Product[];

@@ -165,7 +165,7 @@ de una base de datos o CMS.
 productos de prueba, tres por categoría, incluyendo estados disponible,
 agotado y bajo pedido.
 
-### 8. Preparar las imágenes — PENDIENTE — Agente UX/UI / frontend
+### 8. Preparar las imágenes — COMPLETADO — Agente UX/UI / frontend
 
 **Propósito:** Evitar imágenes rotas y validar el diseño visual.
 
@@ -175,6 +175,11 @@ agotado y bajo pedido.
 - Definir texto alternativo para cada imagen.
 
 **Dependencias:** Pasos 6 y 7.
+
+**Resultado:** Se prepararon 18 placeholders SVG locales en
+`joyeria/public/images/products/`, uno por producto, conservando los nombres
+de archivo definidos en el catálogo. Deben reemplazarse por fotografías
+optimizadas WebP o AVIF antes de publicar.
 
 ## Fase 3: interfaz
 
