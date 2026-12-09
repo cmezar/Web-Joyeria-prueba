@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Collares con perlas" description="Perlas seleccionadas para una expresión clásica y elegante." products={products.filter((product) => product.categoria === 'collares-con-perlas')} />

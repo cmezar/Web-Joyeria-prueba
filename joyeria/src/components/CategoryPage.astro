@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ProductGrid from './ProductGrid.astro';
+import type { Product } from '../types/product';
+interface Props { title: string; description: string; products: Product[]; }
+const { title, description, products } = Astro.props;
+---
+
+<Layout title={`${title} | Emporio Joyas`} description={description}>
+  <section class="mx-auto max-w-7xl px-6 py-16 sm:py-20">
+    <div class="max-w-2xl"><p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Colección Emporio Joyas</p><h1 class="mt-4 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">{title}</h1><p class="mt-5 text-lg leading-8 text-stone-600">{description}</p></div>
+    <div class="mt-12"><ProductGrid products={products} /></div>
+  </section>
+</Layout>

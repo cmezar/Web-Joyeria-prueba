@@ -1,0 +1,146 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { products } from '../../data/products';
+
+export function getStaticPaths() {
+  return products.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+const price = new Intl.NumberFormat('es-CL', {
+  style: 'currency',
+  currency: product.moneda,
+  maximumFractionDigits: 0,
+}).format(product.precio);
+
+const categoryPath = `/${product.categoria}`;
+const categoryLabel = product.categoria.replaceAll('-', ' ');
+const productIndex = products.findIndex((item) => item.id === product.id);
+const weight = (2.4 + productIndex * 0.7).toFixed(1);
+const categorySpecs = {
+  'anillos-de-compromiso': { type: 'Anillos de compromiso', closure: 'Ajuste tradicional', measure: 'Tallas 6 a 20', color: 'Blanco' },
+  'argollas-de-matrimonio': { type: 'Argollas de matrimonio', closure: 'Ajuste tradicional', measure: 'Tallas 6 a 20', color: 'Amarillo' },
+  aros: { type: 'Aros', closure: 'Cierre de presión', measure: 'Diámetro aproximado 12 mm', color: 'Amarillo' },
+  'aros-recien-nacido': { type: 'Aros recién nacido', closure: 'Cierre de rosca', measure: 'Diámetro aproximado 4 mm', color: 'Amarillo' },
+  colgantes: { type: 'Colgantes', closure: 'Argolla de resorte', measure: 'Cadena ajustable de 45 a 50 cm', color: 'Mixto' },
+  'collares-con-perlas': { type: 'Collares con perlas', closure: 'Broche de seguridad', measure: 'Largo aproximado 45 cm', color: 'Blanco' },
+  colleras: { type: 'Colleras', closure: 'Cierre basculante', measure: 'Medida estándar', color: 'Plateado' },
+  anillos: { type: 'Anillos', closure: 'Ajuste tradicional', measure: 'Tallas 6 a 20', color: 'Amarillo' },
+  'anillos-para-el': { type: 'Anillos para él', closure: 'Ajuste tradicional', measure: 'Tallas 18 a 30', color: 'Amarillo' },
+  pulseras: { type: 'Pulseras', closure: 'Broche de seguridad', measure: 'Largo ajustable', color: 'Amarillo' },
+  perlas: { type: 'Perlas', closure: 'Broche de seguridad', measure: 'Largo aproximado 45 cm', color: 'Blanco' },
+};
+const specs = categorySpecs[product.categoria] ?? categorySpecs.anillos;
+---
+
+<Layout title={`${product.nombre} | Emporio Joyas`} description={product.descripcion}>
+  <article class="mx-auto max-w-7xl px-6 py-12 sm:py-16">
+    <nav aria-label="Ruta de navegación" class="mb-8 text-sm text-stone-500">
+      <a href="/" class="hover:text-amber-700">Inicio</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href={categoryPath} class="capitalize hover:text-amber-700">{categoryLabel}</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span class="text-stone-800">{product.nombre}</span>
+    </nav>
+
+    <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
+      <div class="grid gap-4 sm:grid-cols-2 lg:sticky lg:top-8">
+        {product.imagenes.map((image, index) => (
+          <div class:list={['overflow-hidden rounded-2xl bg-stone-100', index === 0 && 'sm:col-span-2']}>
+            <img
+              src={image.src}
+              alt={image.alt}
+              width={image.width ?? 800}
+              height={image.height ?? 800}
+              class="h-full w-full object-cover"
+            />
+          </div>
+        ))}
+      </div>
+
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">{product.material}</p>
+        <h1 class="mt-4 text-4xl font-semibold tracking-tight text-stone-900">{product.nombre}</h1>
+        <p class="mt-5 text-3xl font-semibold text-stone-900">{price}</p>
+        <p class="mt-4 text-sm font-medium text-stone-700">Compra garantizada con Certificado de Garantía y Autenticidad.</p>
+        <p class="mt-6 text-lg leading-8 text-stone-600">{product.descripcion}</p>
+
+        <dl class="mt-8 divide-y divide-stone-200 border-y border-stone-200 text-sm">
+          <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Material</dt><dd class="font-medium text-stone-900">{product.material}</dd></div>
+          <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Referencia</dt><dd class="font-medium text-stone-900">{product.id}</dd></div>
+          <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Disponibilidad</dt><dd class="font-medium text-stone-900">{product.disponibilidad === 'disponible' ? 'Disponible' : product.disponibilidad === 'agotado' ? 'Agotado' : 'Bajo pedido'}</dd></div>
+        </dl>
+
+        <p class="mt-8 rounded-xl bg-amber-50 p-4 text-sm leading-6 text-amber-950">Consulta disponibilidad, medidas y detalles de esta pieza directamente con nuestro equipo.</p>
+      </div>
+    </div>
+
+    <section class="mt-16 border-t border-stone-200 pt-8" aria-label="Información adicional del producto">
+      <div class="flex flex-wrap gap-6 border-b border-stone-200" role="tablist" aria-label="Información del producto">
+        <button type="button" class="product-tab border-b-2 border-stone-900 pb-4 text-sm font-semibold uppercase tracking-wide text-stone-900" data-tab="descripcion" role="tab" aria-selected="true" aria-controls="panel-descripcion">Descripción</button>
+        <button type="button" class="product-tab border-b-2 border-transparent pb-4 text-sm uppercase tracking-wide text-stone-500 hover:text-stone-900" data-tab="detalles" role="tab" aria-selected="false" aria-controls="panel-detalles">Detalles</button>
+        <button type="button" class="product-tab border-b-2 border-transparent pb-4 text-sm uppercase tracking-wide text-stone-500 hover:text-stone-900" data-tab="envio" role="tab" aria-selected="false" aria-controls="panel-envio">Envío</button>
+        <button type="button" class="product-tab border-b-2 border-transparent pb-4 text-sm uppercase tracking-wide text-stone-500 hover:text-stone-900" data-tab="garantia" role="tab" aria-selected="false" aria-controls="panel-garantia">Garantía</button>
+      </div>
+
+      <div class="pt-8">
+        <div id="panel-descripcion" data-panel="descripcion" role="tabpanel">
+          <h2 class="text-2xl font-semibold text-stone-900">{product.nombre}</h2>
+          <p class="mt-5 max-w-3xl leading-8 text-stone-600">{product.descripcion}</p>
+          <p class="mt-5 leading-8 text-stone-600">Información del producto: pieza seleccionada de Emporio Joyas, elaborada con atención artesanal y terminaciones revisadas antes de su entrega.</p>
+          <p class="mt-5 leading-8 text-stone-600">Medida: {specs.measure}. Peso aproximado: {weight} gramos.</p>
+          <p class="mt-5 leading-8 text-stone-600">Para cambios o devoluciones, contáctanos previamente para revisar las condiciones aplicables a la pieza.</p>
+        </div>
+
+        <div id="panel-detalles" data-panel="detalles" role="tabpanel" hidden>
+          <div class="overflow-hidden rounded-xl border border-stone-200 text-sm">
+            <div class="grid grid-cols-1 gap-1 bg-stone-100 p-4 sm:grid-cols-2"><strong>Joya</strong><span>{specs.type}</span></div>
+            <div class="grid grid-cols-1 gap-1 p-4 sm:grid-cols-2"><strong>Tipo de cierre</strong><span>{specs.closure}</span></div>
+            <div class="grid grid-cols-1 gap-1 bg-stone-100 p-4 sm:grid-cols-2"><strong>Producto</strong><span>{product.nombre}</span></div>
+            <div class="grid grid-cols-1 gap-1 p-4 sm:grid-cols-2"><strong>Peso aprox. en gramos</strong><span>{weight}</span></div>
+            <div class="grid grid-cols-1 gap-1 bg-stone-100 p-4 sm:grid-cols-2"><strong>Color del metal</strong><span>{specs.color}</span></div>
+            <div class="grid grid-cols-1 gap-1 p-4 sm:grid-cols-2"><strong>Referencia</strong><span>{product.id}</span></div>
+          </div>
+        </div>
+
+        <div id="panel-envio" data-panel="envio" role="tabpanel" hidden>
+          <h2 class="text-3xl font-semibold text-stone-900">Envío seguro y confiable a tu puerta</h2>
+          <p class="mt-5 max-w-4xl text-lg leading-8 text-stone-600">Coordinamos opciones de entrega para que recibas tu joya con tranquilidad. El envío estándar demora entre 3 y 5 días hábiles y cada pieza se prepara en un empaque discreto y seguro.</p>
+          <p class="mt-5 font-semibold leading-8 text-stone-900">Todos nuestros envíos incluyen un seguro de traslado para nuestros productos.</p>
+        </div>
+
+        <div id="panel-garantia" data-panel="garantia" role="tabpanel" hidden>
+          <h2 class="text-2xl font-semibold text-stone-900">Compra garantizada</h2>
+          <p class="mt-5 max-w-3xl leading-8 text-stone-600">Esta compra cuenta con Certificado de Garantía y Autenticidad de Emporio Joyas. La pieza se entrega revisada y con sus características informadas en la publicación.</p>
+          <p class="mt-5 max-w-3xl leading-8 text-stone-600">Para solicitar asistencia, cambios o devoluciones, comunícate con nosotros antes de enviar la pieza.</p>
+        </div>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<script>
+  const tabs = document.querySelectorAll('.product-tab');
+  const panels = document.querySelectorAll('[data-panel]');
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const selected = tab.dataset.tab;
+      tabs.forEach((item) => {
+        const active = item === tab;
+        item.setAttribute('aria-selected', String(active));
+        item.classList.toggle('border-stone-900', active);
+        item.classList.toggle('font-semibold', active);
+        item.classList.toggle('text-stone-900', active);
+        item.classList.toggle('border-transparent', !active);
+        item.classList.toggle('text-stone-500', !active);
+      });
+      panels.forEach((panel) => {
+        panel.toggleAttribute('hidden', panel.dataset.panel !== selected);
+      });
+    });
+  });
+</script>

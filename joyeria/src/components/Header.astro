@@ -1,0 +1,120 @@
+---
+const currentPath = Astro.url.pathname;
+
+const isCurrent = (paths: string[]) => paths.some((path) => currentPath === path || currentPath.startsWith(`${path}/`));
+const baseItem = 'inline-flex items-center rounded-full px-3 py-2 font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700';
+const activeItem = 'bg-stone-900 text-white shadow-sm';
+const inactiveItem = 'text-stone-600 hover:bg-amber-50 hover:text-amber-900';
+const childItem = 'flex items-center justify-between rounded-lg px-3 py-2.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-amber-700';
+---
+
+<header class="sticky top-0 z-40 border-b border-stone-200/80 bg-white/95 shadow-sm backdrop-blur">
+  <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
+    <a href="/" class="shrink-0 text-lg font-semibold tracking-[0.16em] text-stone-900 transition-opacity hover:opacity-75 sm:text-xl" aria-label="Emporio Joyas, inicio">
+      EMPORIO JOYAS
+    </a>
+    <nav class="w-full overflow-visible lg:w-auto" aria-label="Navegación principal">
+      <ul class="flex min-w-0 flex-wrap items-center justify-start gap-1.5 text-sm lg:min-w-max lg:flex-nowrap lg:justify-end">
+        <li><a href="/" class:list={[baseItem, currentPath === '/' ? activeItem : inactiveItem]} aria-current={currentPath === '/' ? 'page' : undefined}>Inicio</a></li>
+        <li>
+          <details class="menu-dropdown group relative" data-menu-section="matrimonio">
+            <summary class:list={[baseItem, isCurrent(['/anillos-de-compromiso', '/argollas-de-matrimonio']) ? activeItem : inactiveItem]}>Matrimonio <span class="menu-chevron ml-2 inline-block h-1.5 w-1.5" aria-hidden="true"></span></summary>
+            <ul class="z-20 mt-2 min-w-60 rounded-xl border border-stone-200 bg-white p-2 shadow-xl lg:absolute lg:right-0 lg:left-auto lg:mt-3">
+              <li><a href="/anillos-de-compromiso" class:list={[childItem, currentPath === '/anillos-de-compromiso' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/anillos-de-compromiso' ? 'page' : undefined}>Anillos de compromiso</a></li>
+              <li><a href="/argollas-de-matrimonio" class:list={[childItem, currentPath === '/argollas-de-matrimonio' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/argollas-de-matrimonio' ? 'page' : undefined}>Anillos de matrimonio</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="menu-dropdown group relative" data-menu-section="para-ellas">
+            <summary class:list={[baseItem, isCurrent(['/anillos', '/aros', '/collares-con-perlas', '/colgantes']) ? activeItem : inactiveItem]}>Para ellas <span class="menu-chevron ml-2 inline-block h-1.5 w-1.5" aria-hidden="true"></span></summary>
+            <ul class="z-20 mt-2 min-w-52 rounded-xl border border-stone-200 bg-white p-2 shadow-xl lg:absolute lg:right-0 lg:left-auto lg:mt-3">
+              <li><a href="/anillos" class:list={[childItem, currentPath === '/anillos' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/anillos' ? 'page' : undefined}>Anillos</a></li>
+              <li><a href="/aros" class:list={[childItem, currentPath === '/aros' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/aros' ? 'page' : undefined}>Aros</a></li>
+              <li><a href="/collares-con-perlas" class:list={[childItem, currentPath === '/collares-con-perlas' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/collares-con-perlas' ? 'page' : undefined}>Collares</a></li>
+              <li><a href="/colgantes" class:list={[childItem, currentPath === '/colgantes' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/colgantes' ? 'page' : undefined}>Colgantes</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="menu-dropdown group relative" data-menu-section="para-el">
+            <summary class:list={[baseItem, isCurrent(['/anillos-para-el', '/colleras', '/pulseras']) ? activeItem : inactiveItem]}>Para él <span class="menu-chevron ml-2 inline-block h-1.5 w-1.5" aria-hidden="true"></span></summary>
+            <ul class="z-20 mt-2 min-w-44 rounded-xl border border-stone-200 bg-white p-2 shadow-xl lg:absolute lg:right-0 lg:left-auto lg:mt-3">
+              <li><a href="/anillos-para-el" class:list={[childItem, currentPath === '/anillos-para-el' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/anillos-para-el' ? 'page' : undefined}>Anillos</a></li>
+              <li><a href="/colleras" class:list={[childItem, currentPath === '/colleras' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/colleras' ? 'page' : undefined}>Colleras</a></li>
+              <li><a href="/pulseras" class:list={[childItem, currentPath === '/pulseras' ? 'bg-amber-50 font-semibold text-amber-900' : 'text-stone-600 hover:bg-stone-50 hover:text-stone-900']} aria-current={currentPath === '/pulseras' ? 'page' : undefined}>Pulseras</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="/reparaciones" data-menu-section="reparaciones" class:list={[baseItem, currentPath === '/reparaciones' ? activeItem : inactiveItem]} aria-current={currentPath === '/reparaciones' ? 'page' : undefined}>Reparaciones</a></li>
+        <li><a href="/tasacion" data-menu-section="tasacion" class:list={[baseItem, currentPath === '/tasacion' ? activeItem : inactiveItem]} aria-current={currentPath === '/tasacion' ? 'page' : undefined}>Tasación</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const dropdowns = document.querySelectorAll('.menu-dropdown');
+
+  dropdowns.forEach((dropdown) => {
+    dropdown.addEventListener('toggle', () => {
+      if (!dropdown.open) return;
+      dropdowns.forEach((other) => {
+        if (other !== dropdown) other.removeAttribute('open');
+      });
+    });
+  });
+
+  const scrollSections = document.querySelectorAll('[data-scroll-section]');
+  const menuTargets = document.querySelectorAll('[data-menu-section]');
+
+  const setScrollActiveMenu = (sectionId) => {
+    menuTargets.forEach((target) => {
+      const control = target.matches('a, summary') ? target : target.querySelector('summary');
+      if (!control) return;
+      const active = target.dataset.menuSection === sectionId;
+      control.classList.toggle('bg-stone-900', active);
+      control.classList.toggle('text-white', active);
+      control.classList.toggle('shadow-sm', active);
+      control.classList.toggle('text-stone-600', !active);
+      control.classList.toggle('hover:bg-amber-50', !active);
+      control.classList.toggle('hover:text-amber-900', !active);
+    });
+  };
+
+  if (scrollSections.length > 0) {
+    const updateScrollActiveMenu = () => {
+      const headerOffset = 130;
+      let currentSection = scrollSections[0].id;
+      scrollSections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= headerOffset) currentSection = section.id;
+      });
+      setScrollActiveMenu(currentSection);
+    };
+    window.addEventListener('scroll', updateScrollActiveMenu, { passive: true });
+    updateScrollActiveMenu();
+  }
+</script>
+
+<style>
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .menu-dropdown[open] .menu-chevron {
+    transform: rotate(225deg) translateY(-1px);
+  }
+
+  .menu-chevron {
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg) translateY(-1px);
+    transition: transform 180ms ease;
+  }
+
+  @media (max-width: 1023px) {
+    .menu-dropdown > ul {
+      width: min(100vw - 2rem, 22rem);
+    }
+  }
+</style>

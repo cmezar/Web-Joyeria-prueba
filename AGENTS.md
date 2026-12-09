@@ -1,5 +1,17 @@
 # Instrucciones para agentes
 
+## Regla de sincronización con GitHub — INAMOVIBLE
+
+- Todos los cambios deben permanecer inicialmente en la rama local activa.
+- No ejecutar `git push`, publicar ramas, crear pull requests ni sincronizar
+  cambios con GitHub automáticamente.
+- Solo subir cambios al repositorio remoto cuando el usuario lo indique de
+  forma explícita.
+- Se pueden crear commits locales si ayudan a organizar el trabajo, pero se
+  debe informar al usuario y no subirlos al remoto sin autorización explícita.
+- Antes de cualquier subida autorizada, verificar el estado de la rama y
+  mostrar qué commit o cambios serán enviados.
+
 ## Estructura obligatoria
 
 Cada agente debe vivir en su propio directorio dentro de `src/`:

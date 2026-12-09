@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Anillos para él" description="Anillos de líneas sobrias y materiales seleccionados para él." products={products.filter((product) => product.categoria === 'anillos-para-el')} />

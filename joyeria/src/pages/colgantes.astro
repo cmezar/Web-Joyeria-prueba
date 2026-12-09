@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Colgantes" description="Detalles que aportan personalidad y significado a tu estilo." products={products.filter((product) => product.categoria === 'colgantes')} />

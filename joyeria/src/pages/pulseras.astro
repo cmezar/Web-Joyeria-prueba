@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Pulseras" description="Eslabones, piedras y materiales seleccionados para acompañarte." products={products.filter((product) => product.categoria === 'pulseras')} />

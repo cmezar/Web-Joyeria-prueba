@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { normalizeWhatsAppPhone, whatsappPhone } from '../config/contact';
+
+const phone = normalizeWhatsAppPhone(whatsappPhone);
+const whatsappUrl = phone ? `https://wa.me/${phone}` : '#';
+---
+
+<Layout title="Contacto | Emporio Joyas" description="Contacta al equipo de Emporio Joyas.">
+  <section class="mx-auto max-w-4xl px-6 py-20">
+    <p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Estamos para ayudarte</p>
+    <h1 class="mt-4 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl">Contacto</h1>
+    <p class="mt-6 max-w-2xl text-lg leading-8 text-stone-600">Consulta disponibilidad, medidas, materiales y alternativas directamente con nuestro vendedor.</p>
+    <div class="mt-10 grid gap-6 sm:grid-cols-2">
+      <div class="rounded-2xl border border-stone-200 bg-white p-6">
+        <h2 class="font-semibold text-stone-900">WhatsApp</h2>
+        <p class="mt-2 text-sm leading-6 text-stone-600">Recibe una respuesta personalizada sobre cualquier pieza del catálogo.</p>
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-700">Escribir por WhatsApp</a>
+      </div>
+      <div class="rounded-2xl border border-stone-200 bg-white p-6">
+        <h2 class="font-semibold text-stone-900">Información de contacto</h2>
+        <dl class="mt-4 space-y-3 text-sm leading-6 text-stone-600">
+          <div><dt class="font-semibold text-stone-900">Correo electrónico</dt><dd><a class="underline hover:text-amber-700" href="mailto:emporiojoyas@emporiojoyas.cl">emporiojoyas@emporiojoyas.cl</a></dd></div>
+          <div><dt class="font-semibold text-stone-900">Teléfonos</dt><dd><a class="underline hover:text-amber-700" href="tel:+56998409273">+56 9984 09273</a> · <a class="underline hover:text-amber-700" href="tel:+56222691585">222691585</a></dd></div>
+          <div><dt class="font-semibold text-stone-900">Oficina comercial</dt><dd>Pedro de Valdivia 3474, local 63 B, Caracol Ñuñoa Centro, último piso, ascensor.</dd></div>
+        </dl>
+        <p class="mt-5 rounded-lg bg-amber-50 p-3 text-sm font-medium text-amber-950">Atendemos solo previa cita telefónica.</p>
+      </div>
+    </div>
+  </section>
+</Layout>

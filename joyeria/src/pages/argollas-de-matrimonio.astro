@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Argollas de matrimonio" description="Argollas para celebrar un compromiso para toda la vida." products={products.filter((product) => product.categoria === 'argollas-de-matrimonio')} />

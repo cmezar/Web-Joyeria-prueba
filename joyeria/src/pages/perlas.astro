@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Perlas" description="Perlas cultivadas y naturales con brillo y carácter propio." products={products.filter((product) => product.categoria === 'perlas')} />
