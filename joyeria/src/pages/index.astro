@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import ProductGrid from '../components/ProductGrid.astro';
+import { products } from '../data/products';
 ---
 
 <Layout>
@@ -8,5 +10,9 @@ import Layout from '../layouts/Layout.astro';
     <h1 class="mx-auto mt-5 max-w-3xl text-4xl font-semibold tracking-tight text-stone-900 sm:text-6xl">Joyas para momentos extraordinarios</h1>
     <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-stone-600">Explora nuestra colección y consulta directamente con el vendedor por WhatsApp.</p>
     <a href="/anillos-de-compromiso" class="mt-9 inline-flex rounded-full bg-stone-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900">Explorar colección</a>
+  </section>
+  <section class="mx-auto max-w-7xl px-6 pb-24" aria-labelledby="destacados">
+    <div class="mb-8 flex items-end justify-between gap-4"><div><p class="text-sm font-semibold uppercase tracking-[0.25em] text-amber-700">Catálogo</p><h2 id="destacados" class="mt-2 text-3xl font-semibold text-stone-900">Piezas destacadas</h2></div><a href="/anillos" class="text-sm font-semibold text-stone-700 underline underline-offset-4 hover:text-amber-700">Ver colección</a></div>
+    <ProductGrid products={products.slice(0, 6)} />
   </section>
 </Layout>

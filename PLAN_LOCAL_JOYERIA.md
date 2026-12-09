@@ -218,7 +218,7 @@ responsive y pie de página.
 con cabecera, navegación, enlace de salto al contenido, metadatos, contenedor
 responsive y pie de página.
 
-### 10. Implementar catálogo y filtros — PENDIENTE — Agente frontend
+### 10. Implementar catálogo y filtros — COMPLETADO — Agente frontend
 
 **Propósito:** Permitir explorar todos los productos o una categoría.
 
@@ -226,6 +226,10 @@ Implementar vista general, filtros por categoría, tarjetas con imagen, nombre,
 material, precio y disponibilidad, además de un estado vacío.
 
 **Dependencias:** Pasos 7, 8 y 9.
+
+**Resultado:** Componentes reutilizables de tarjetas y grilla creados, catálogo
+destacado agregado al inicio y páginas filtradas creadas para anillos de
+compromiso, aros, colgantes, anillos, pulseras y perlas.
 
 ### 11. Implementar el detalle del producto — PENDIENTE — Agente frontend
 

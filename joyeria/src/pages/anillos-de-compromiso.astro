@@ -1,0 +1,5 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { products } from '../data/products';
+---
+<CategoryPage title="Anillos de compromiso" description="Diseños para celebrar una decisión importante, desde solitarios hasta piezas de tres piedras." products={products.filter((product) => product.categoria === 'anillos-de-compromiso')} />
