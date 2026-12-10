@@ -1,1 +1,37 @@
 @import "tailwindcss";
+
+/* Paleta Emporio Joyas: adaptación contemporánea de la referencia clásica. */
+:root {
+  --emporio-ivory: #fcfaf5;
+  --emporio-paper: #fffdf8;
+  --emporio-burgundy: #5a1f2b;
+  --emporio-burgundy-dark: #42151f;
+  --emporio-gold: #8a6220;
+  --emporio-gold-soft: #fbf5e6;
+  --emporio-olive: #6f7354;
+  --emporio-ink: #2b2520;
+  --emporio-muted: #6b5a52;
+  --emporio-line: #e8dfd4;
+}
+
+/* Sustituye los neutros de Tailwind por la identidad visual de Emporio. */
+.bg-stone-50 { background-color: var(--emporio-ivory); }
+.bg-white { background-color: var(--emporio-paper); }
+.bg-stone-100 { background-color: #f4ede4; }
+.bg-stone-900 { background-color: var(--emporio-burgundy); }
+.text-stone-900 { color: var(--emporio-ink); }
+.text-stone-800 { color: #3a2e2a; }
+.text-stone-700 { color: #51413b; }
+.text-stone-600 { color: var(--emporio-muted); }
+.text-stone-500 { color: #7c6c65; }
+.border-stone-200 { border-color: var(--emporio-line); }
+.border-stone-300 { border-color: #d5c4b1; }
+.bg-amber-50 { background-color: var(--emporio-gold-soft); }
+.text-amber-700 { color: var(--emporio-gold); }
+.text-amber-800 { color: #6f4a16; }
+.text-amber-950 { color: #3f2c14; }
+.border-amber-200 { border-color: #ead8aa; }
+.hover\:bg-stone-900:hover { background-color: var(--emporio-burgundy-dark); }
+.hover\:bg-stone-700:hover { background-color: var(--emporio-burgundy-dark); }
+.hover\:bg-amber-50:hover { background-color: var(--emporio-gold-soft); }
+.hover\:text-amber-700:hover { color: var(--emporio-gold); }

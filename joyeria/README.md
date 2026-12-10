@@ -7,6 +7,17 @@ venta en línea, carrito ni pagos.
 El diseño utiliza un enfoque mobile-first y se adapta a teléfonos, tablets y
 escritorios.
 
+## Identidad visual
+
+La interfaz utiliza una adaptación moderna de la paleta tradicional de Emporio
+Joyas:
+
+- Marfil cálido: fondos principales.
+- Burdeos profundo: marca, títulos destacados y acciones principales.
+- Dorado: acentos, enlaces activos y llamados de atención.
+- Oliva: detalles secundarios.
+- Verde: reservado para acciones de WhatsApp.
+
 ## Requisitos
 
 - Node.js LTS.
