@@ -69,6 +69,7 @@ Abrir `http://localhost:4321`.
 /colleras
 /reparaciones
 /tasacion
+/garantia
 /anillos
 /anillos-para-el
 /pulseras

@@ -198,6 +198,7 @@ El frontend debe implementar como mínimo estas rutas:
 /colleras
 /reparaciones
 /tasacion
+/garantia
 /anillos
 /anillos-para-el
 /pulseras
