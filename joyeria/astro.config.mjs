@@ -8,7 +8,9 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
     server: {
-      allowedHosts: ['developing-contributions-any-year.trycloudflare.com'],
+      // Cloudflare Quick Tunnel cambia el subdominio en cada sesión.
+      // Solo usar esta configuración durante desarrollo local.
+      allowedHosts: true,
     },
   }
 });
