@@ -32,6 +32,7 @@ El sitio permitirá:
 | `/colleras` | Catálogo de colleras | Público |
 | `/reparaciones` | Servicio de reparación y mantenimiento | Público |
 | `/tasacion` | Servicio de reporte y tasación de joyas | Público |
+| `/garantia` | Información del certificado de garantía | Público |
 | `/anillos` | Catálogo general de anillos | Público |
 | `/anillos-para-el` | Catálogo de anillos para él | Público |
 | `/pulseras` | Catálogo de pulseras | Público |

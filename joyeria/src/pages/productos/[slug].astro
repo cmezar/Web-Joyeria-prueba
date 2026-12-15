@@ -18,6 +18,8 @@ const price = new Intl.NumberFormat('es-CL', {
 
 const categoryPath = `/${product.categoria}`;
 const categoryLabel = product.categoria.replaceAll('-', ' ');
+const siteUrl = import.meta.env.PUBLIC_SITE_URL?.replace(/\/$/, '');
+const productUrl = siteUrl ? `${siteUrl}/productos/${product.slug}` : undefined;
 const productIndex = products.findIndex((item) => item.id === product.id);
 const weight = (2.4 + productIndex * 0.7).toFixed(1);
 const categorySpecs = {
@@ -36,7 +38,29 @@ const categorySpecs = {
 const specs = categorySpecs[product.categoria] ?? categorySpecs.anillos;
 ---
 
-<Layout title={`${product.nombre} | Emporio Joyas`} description={product.descripcion}>
+<Layout
+  title={`${product.nombre} | Emporio Joyas`}
+  description={product.descripcion}
+  structuredData={{
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.nombre,
+    description: product.descripcion,
+    sku: product.id,
+    category: product.categoria,
+    material: product.material,
+    image: product.imagenes.map((image) => siteUrl ? `${siteUrl}${image.src}` : image.src),
+    ...(productUrl ? { url: productUrl } : {}),
+    brand: { '@type': 'Brand', name: 'Emporio Joyas' },
+    offers: {
+      '@type': 'Offer',
+      priceCurrency: product.moneda,
+      price: product.precio,
+      availability: product.disponibilidad === 'agotado' ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+      ...(productUrl ? { url: productUrl } : {}),
+    },
+  }}
+>
   <article class="mx-auto max-w-7xl px-6 py-12 sm:py-16">
     <nav aria-label="Ruta de navegación" class="mb-8 text-sm text-stone-500">
       <a href="/" class="hover:text-amber-700">Inicio</a>
@@ -74,7 +98,10 @@ const specs = categorySpecs[product.categoria] ?? categorySpecs.anillos;
           <div class="flex justify-between gap-4 py-4"><dt class="text-stone-500">Disponibilidad</dt><dd class="font-medium text-stone-900">{product.disponibilidad === 'disponible' ? 'Disponible' : product.disponibilidad === 'agotado' ? 'Agotado' : 'Bajo pedido'}</dd></div>
         </dl>
 
-        <p class="mt-8 rounded-xl bg-amber-50 p-4 text-sm leading-6 text-amber-950">Consulta disponibilidad, medidas y detalles de esta pieza directamente con nuestro equipo.</p>
+        <div class="mt-8 rounded-xl bg-amber-50 p-5 text-amber-950">
+          <h2 class="font-semibold">Personaliza tu joya</h2>
+          <p class="mt-2 text-sm leading-6">¿Quieres mejorar o adaptar esta pieza? Podemos personalizar medidas, materiales, piedras y terminaciones para crear una joya a tu medida. Escríbenos y conversemos tu idea.</p>
+        </div>
       </div>
     </div>
 
