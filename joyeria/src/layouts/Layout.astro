@@ -2,17 +2,37 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import FloatingWhatsApp from '../components/FloatingWhatsApp.astro';
+import GoogleTagManager from '../components/GoogleTagManager.astro';
 import '../styles/global.css';
 
 interface Props {
   title?: string;
   description?: string;
+  structuredData?: Record<string, unknown>;
 }
 
 const {
   title = 'Emporio Joyas | Catálogo de joyería',
   description = 'Descubre anillos, aros, colgantes, pulseras y perlas seleccionadas.',
+  structuredData,
 } = Astro.props;
+
+const siteUrl = import.meta.env.PUBLIC_SITE_URL?.replace(/\/$/, '');
+const canonicalUrl = siteUrl ? `${siteUrl}${Astro.url.pathname}` : undefined;
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'JewelryStore',
+  name: 'Emporio Joyas',
+  description,
+  ...(siteUrl ? { url: siteUrl } : {}),
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Pedro de Valdivia 3474, local 63 B',
+    addressLocality: 'Ñuñoa',
+    addressRegion: 'Santiago',
+    addressCountry: 'CL',
+  },
+};
 ---
 
 <!doctype html>
@@ -22,7 +42,21 @@ const {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="generator" content={Astro.generator} />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    <meta property="og:site_name" content="Emporio Joyas" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)}></script>
+    {structuredData && <script type="application/ld+json" set:html={JSON.stringify(structuredData)}></script>}
+    <GoogleTagManager />
     <title>{title}</title>
   </head>
   <body class="min-h-screen bg-stone-50 text-stone-800 antialiased">
@@ -33,5 +67,8 @@ const {
       <Footer />
       <FloatingWhatsApp />
     </div>
+    {import.meta.env.PUBLIC_GTM_ID && (
+      <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${import.meta.env.PUBLIC_GTM_ID}`} height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    )}
   </body>
 </html>

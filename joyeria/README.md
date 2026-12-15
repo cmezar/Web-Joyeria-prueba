@@ -44,9 +44,31 @@ Editar `.env` y completar:
 
 ```env
 PUBLIC_WHATSAPP_PHONE=56912345678
+PUBLIC_SITE_URL=https://www.emporiojoyas.cl
+PUBLIC_GTM_ID=GTM-XXXXXXX
 ```
 
 Usar código de país, sin `+`, espacios ni guiones. Nunca subir `.env`.
+
+`PUBLIC_GTM_ID` es opcional durante desarrollo. Antes de publicar, reemplázalo
+por el ID real de tu contenedor de Google Tag Manager.
+
+## SEO y Google Tag Manager
+
+El sitio incluye títulos y descripciones por página, URLs canónicas cuando se
+configura `PUBLIC_SITE_URL`, etiquetas Open Graph, datos estructurados de la
+joyería y de cada producto, `sitemap.xml` y `robots.txt`.
+
+Para activar Google Tag Manager:
+
+1. Crea un contenedor web en Google Tag Manager.
+2. Copia su ID, por ejemplo `GTM-XXXXXXX`.
+3. Configúralo en `.env` como `PUBLIC_GTM_ID=GTM-XXXXXXX`.
+4. Define en GTM las etiquetas de Google Analytics, conversiones y eventos que
+   quieras medir.
+
+No pongas claves privadas en variables `PUBLIC_`; estas variables pueden llegar
+al navegador.
 
 ## Ejecución local
 
